@@ -1,0 +1,1808 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Vantage Advisory: Strategic advisory for MedTech &amp; health systems</title>
+<meta name="description" content="An independent, senior-led strategic advisory firm helping MedTech companies, investors and health systems bring structure to complex markets, expand coverage and grow revenue worldwide.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' fill='%231F3A5F'/%3E%3Cpath d='M22 28 L50 80 L72 30' fill='none' stroke='%23F4F1EA' stroke-width='9' stroke-linecap='square'/%3E%3Cpath d='M78 12 L85 19 L78 26 L71 19 Z' fill='%23C9A96E'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Jost:wght@300;400;500&amp;display=swap" rel="stylesheet">
+<style>
+/* ---------- Colors and type ---------- */
+:root{
+  --paper:#F7F8FA;
+  --mist:#E9EDF3;
+  --surface:#FFFFFF;
+  --ink:#16263D;
+  --head:#1F3A5F;
+  --muted:#4A5868;
+  --rule:#D3D9E2;
+  --accent-text:#7C5A2A;
+  --brass:#A8834A;
+  --navy:#1F3A5F;
+  --navy-rule:#36507A;
+  --on-navy:#F4F1EA;
+  --on-navy-muted:#C9D3DE;
+  --champagne:#D4B67E;
+  --btn-bg:#1F3A5F;
+  --btn-fg:#F4F1EA;
+}
+@media (prefers-color-scheme: dark){
+  :root{
+    color-scheme:dark;
+    --paper:#0F1B2D;
+    --mist:#132338;
+    --surface:#172A42;
+    --ink:#E8ECF2;
+    --head:#F4F1EA;
+    --muted:#B4C0CF;
+    --rule:#2B415F;
+    --accent-text:#D4B67E;
+    --btn-bg:#C9A96E;
+    --btn-fg:#16263D;
+  }
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;background:var(--paper);color:var(--ink);
+  font-family:'Jost','Futura','Century Gothic','Helvetica Neue',Arial,sans-serif;
+  font-size:18px;line-height:1.6;font-weight:400;-webkit-font-smoothing:antialiased;
+}
+a{color:inherit}
+p{margin:0}
+:focus-visible{outline:2px solid var(--brass);outline-offset:3px}
+.wrap{max-width:1200px;margin:0 auto;padding-left:28px;padding-right:28px}
+.band{padding-top:104px;padding-bottom:104px}
+.band--mist{background:var(--mist)}
+.label{font-size:15px;font-weight:500;letter-spacing:.04em;color:var(--accent-text);margin:0 0 14px}
+h2{margin:0;font-size:clamp(30px,3.6vw,46px);font-weight:400;line-height:1.12;letter-spacing:-.015em;color:var(--head);max-width:24ch}
+h3{margin:0;font-size:21px;font-weight:500;line-height:1.3;color:var(--head)}
+.head{margin-bottom:52px}
+.lede{margin-top:18px;max-width:40em;font-size:19px;font-weight:300;color:var(--muted)}
+
+/* ---------- Buttons ---------- */
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;min-height:52px;padding:0 28px;
+  font:inherit;font-size:16px;font-weight:500;text-decoration:none;border:1px solid transparent;cursor:pointer;
+  transition:background-color .2s ease,color .2s ease,border-color .2s ease,opacity .2s ease;
+}
+.btn--gold{background:#C9A96E;color:#16263D}
+.btn--gold:hover{background:#DCC08C}
+.btn--outline-light{border-color:#8FA3B8;color:var(--on-navy)}
+.btn--outline-light:hover{background:var(--on-navy);color:var(--navy)}
+.btn--solid{background:var(--btn-bg);color:var(--btn-fg)}
+.btn--solid:hover{opacity:.88}
+
+/* ---------- First screen ---------- */
+.hero{position:relative;background:var(--navy);color:var(--on-navy);overflow:hidden}
+.hero::before{
+  content:"";position:absolute;inset:0;z-index:1;pointer-events:none;
+  background:linear-gradient(100deg,rgba(10,20,36,.84) 0%,rgba(14,27,45,.70) 52%,rgba(10,20,36,.78) 100%);
+}
+.hero__slides{
+  position:absolute;top:0;left:0;bottom:0;width:300%;z-index:0;pointer-events:none;
+  display:flex;transition:transform .95s cubic-bezier(.22,1,.36,1);
+}
+.hero__bg{
+  position:relative;flex:0 0 33.333333%;width:33.333333%;height:100%;object-fit:cover;
+  opacity:.42;filter:brightness(.58) saturate(.8) contrast(1.08);transform:scale(1.04);
+  transition:transform 6s ease;
+}
+.hero__bg.is-active{transform:scale(1)}
+.hero__lines{position:absolute;top:0;left:0;width:100%;height:100%;z-index:1;pointer-events:none}
+.site-header{position:relative;z-index:3;display:flex;align-items:center;justify-content:space-between;gap:20px;padding-top:26px;padding-bottom:26px}
+.brand{display:flex;align-items:center;gap:14px;text-decoration:none;color:var(--on-navy)}
+.brand__name{display:flex;flex-direction:column;gap:5px}
+.brand__name b{font-size:19px;font-weight:500;letter-spacing:.3em;line-height:1}
+.brand__name small{font-size:9px;font-weight:500;letter-spacing:.62em;line-height:1;color:var(--champagne)}
+.nav{display:flex;gap:30px;font-size:16px}
+.nav a{text-decoration:none;color:var(--on-navy);padding:6px 0;border-bottom:1px solid transparent}
+.nav a:hover{border-bottom-color:var(--champagne)}
+.menu-btn{display:none;align-items:center;min-height:44px;padding:0 16px;background:transparent;border:1px solid #8FA3B8;color:var(--on-navy);font:inherit;font-size:15px;font-weight:500;cursor:pointer}
+.hero__grid{position:relative;z-index:2;display:grid;grid-template-columns:minmax(0,1.55fr) minmax(0,1fr);gap:40px;align-items:center;padding-top:42px;padding-bottom:54px}
+.hero__counter{display:flex;align-items:baseline;gap:3px;margin:0 0 22px;font-weight:500;line-height:1;color:var(--on-navy)}
+.hero__counter span{font-size:32px;letter-spacing:-.02em;display:inline-block;transition:transform .3s ease,opacity .3s ease}
+.hero__counter small{font-size:14px;color:var(--on-navy-muted);letter-spacing:.04em}
+.hero__rail{border-left:1px solid rgba(244,241,234,.22);padding-left:26px}
+.eyebrow{display:flex;align-items:center;gap:16px;margin:0 0 20px;font-size:12.5px;font-weight:500;letter-spacing:.26em;color:var(--champagne)}
+.eyebrow::before{content:"";flex:none;width:36px;height:1px;background:var(--champagne)}
+.hero__panels-wrap{overflow:hidden}
+.hero__panels{
+  display:flex;width:300%;
+  transition:transform .78s cubic-bezier(.22,1,.36,1);
+}
+.hero__panel{
+  flex:0 0 33.333333%;width:33.333333%;min-width:0;
+  opacity:.12;pointer-events:none;transition:opacity .45s ease;
+}
+.hero__panel.is-active{opacity:1;pointer-events:auto}
+h1,.hero__h1{margin:0;font-size:clamp(32px,4.5vw,64px);font-weight:300;line-height:1.09;letter-spacing:-.025em;color:var(--on-navy)}
+h1 .line,.hero__h1 .line{display:block;white-space:nowrap}
+.rot{display:inline-block;color:var(--champagne);font-weight:400;transition:opacity .35s ease,transform .35s ease}
+.rot.is-out{opacity:0;transform:translateY(-.25em)}
+.hero__sub{margin-top:22px;max-width:34em;font-size:18px;font-weight:300;line-height:1.65;color:var(--on-navy-muted)}
+.hero__cta{display:flex;flex-wrap:wrap;align-items:center;gap:16px;margin-top:30px}
+.hero__cta .btn--gold{border-radius:999px;padding:0 30px}
+.hero__arrows{display:flex;align-items:center;gap:10px}
+.hero__arrow{
+  display:inline-flex;align-items:center;justify-content:center;width:44px;height:44px;border-radius:50%;
+  background:transparent;border:1px solid rgba(244,241,234,.45);color:var(--on-navy);
+  font-size:18px;line-height:1;cursor:pointer;
+  transition:background-color .2s ease,border-color .2s ease,color .2s ease,transform .2s ease;
+}
+.hero__arrow:hover{background:var(--on-navy);border-color:var(--on-navy);color:var(--navy)}
+.hero__mark{justify-self:end;width:100%;max-width:380px}
+.hero__mark svg{display:block;width:100%;overflow:visible}
+
+.hero__bottom{
+  position:relative;z-index:2;display:flex;align-items:flex-end;justify-content:space-between;
+  gap:32px;padding-bottom:34px;
+}
+.hero__connect{display:flex;align-items:center;gap:16px;font-size:11px;font-weight:500;letter-spacing:.22em;color:var(--on-navy-muted)}
+.hero__connect-line{width:68px;height:1px;background:rgba(244,241,234,.25)}
+.hero__links{display:flex;align-items:center;gap:14px}
+.hero__links a{
+  display:inline-flex;align-items:center;justify-content:center;width:30px;height:30px;border-radius:50%;
+  color:var(--on-navy-muted);text-decoration:none;border:1px solid rgba(244,241,234,.18);
+  transition:color .2s ease,border-color .2s ease,background-color .2s ease;
+}
+.hero__links a:hover{color:var(--champagne);border-color:var(--champagne);background:rgba(212,182,126,.08)}
+.hero__tabs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:26px;max-width:650px;width:100%}
+.hero__tab{
+  position:relative;display:flex;flex-direction:column;gap:4px;background:none;border:0;border-left:2px solid rgba(244,241,234,.22);
+  padding:2px 0 2px 14px;text-align:left;cursor:pointer;color:var(--on-navy-muted);font:inherit;
+  transition:border-color .25s ease,color .25s ease;
+}
+.hero__tab::before{
+  content:"";position:absolute;left:-2px;top:0;width:2px;height:0;background:#C9A96E;
+}
+.hero__tab b{font-size:11px;font-weight:500;letter-spacing:.14em;color:var(--champagne);opacity:.7;transition:opacity .25s ease}
+.hero__tab span{font-size:11.5px;font-weight:500;letter-spacing:.1em;line-height:1.35;text-transform:uppercase}
+.hero__tab:hover{color:var(--on-navy);border-left-color:rgba(212,182,126,.65)}
+.hero__tab.is-active{color:var(--on-navy)}
+.hero__tab.is-active::before{animation:heroTabFill 5.2s linear forwards}
+.hero__tab.is-active b{opacity:1}
+@keyframes heroTabFill{from{height:0}to{height:100%}}
+
+.ticker-band{position:relative;z-index:2;border-top:1px solid var(--navy-rule);overflow:hidden}
+.ticker{display:flex;width:max-content;animation:ticker 60s linear infinite}
+.ticker:hover{animation-play-state:paused}
+.ticker ul{display:flex;align-items:center;gap:38px;list-style:none;margin:0;padding:22px 38px 22px 0;font-size:13px;font-weight:500;letter-spacing:.24em;color:var(--on-navy-muted);white-space:nowrap}
+.ticker li{display:flex;align-items:center;gap:38px}
+.ticker li::after{content:"";width:6px;height:6px;background:var(--brass);transform:rotate(45deg)}
+
+/* First-screen motion (plays once on load, then two slow loops) */
+.rise{animation:rise 1s cubic-bezier(.2,.7,.2,1) backwards;animation-delay:var(--d,0s)}
+.fade{animation:fade 1.4s ease backwards;animation-delay:var(--d,0s)}
+.draw{stroke-dasharray:100;stroke-dashoffset:0;animation:draw 1.6s cubic-bezier(.6,0,.2,1) backwards;animation-delay:var(--d,0s)}
+.flow{animation:flow 10s linear infinite}
+.spin{transform-box:fill-box;transform-origin:center;animation:spin 70s linear infinite}
+.spin--rev{animation-duration:100s;animation-direction:reverse}
+.orbit{transform-box:view-box;transform-origin:200px 200px;animation:spin 26s linear infinite}
+.peak{transform-box:fill-box;transform-origin:center;animation:peak 1.2s cubic-bezier(.2,.7,.2,1) 1.9s backwards,float 5s ease-in-out 3.2s infinite}
+.peak--once{animation:peak 1s cubic-bezier(.2,.7,.2,1) 1.1s backwards}
+.ping{transform-box:fill-box;transform-origin:center;animation:ping 3s ease-out 2.8s infinite backwards}
+@keyframes rise{from{opacity:0;transform:translateY(28px)}to{opacity:1;transform:none}}
+@keyframes fade{from{opacity:0}to{opacity:1}}
+@keyframes draw{from{stroke-dashoffset:100}to{stroke-dashoffset:0}}
+@keyframes flow{to{stroke-dashoffset:-120}}
+@keyframes spin{to{transform:rotate(360deg)}}
+@keyframes peak{from{opacity:0;transform:translateY(40px) rotate(-45deg) scale(.4)}to{opacity:1;transform:none}}
+@keyframes float{0%,100%{transform:translateY(0)}50%{transform:translateY(-8px)}}
+@keyframes ping{0%{opacity:0;transform:scale(1)}12%{opacity:.85}100%{opacity:0;transform:scale(3.4)}}
+@keyframes ticker{to{transform:translateX(-50%)}}
+
+/* ---------- Key facts ---------- */
+.facts-head{display:flex;align-items:flex-end;justify-content:space-between;gap:28px;margin-bottom:40px}
+.facts-head__title{margin:0;font-size:clamp(30px,3.6vw,46px);font-weight:500;line-height:1.08;letter-spacing:-.015em;text-transform:uppercase;color:var(--head);max-width:22ch}
+.facts-head__title span{display:block;color:var(--accent-text)}
+.facts-head__more{
+  display:inline-flex;align-items:center;gap:12px;text-decoration:none;
+  font-size:13px;font-weight:500;letter-spacing:.12em;text-transform:uppercase;color:var(--head);
+  transition:opacity .2s ease;
+}
+.facts-head__more:hover{opacity:.8}
+.facts-head__circle{
+  display:inline-flex;align-items:center;justify-content:center;width:40px;height:40px;border-radius:50%;
+  background:var(--mist);border:1px solid var(--rule);color:var(--head);font-size:16px;
+  transition:transform .25s ease,background-color .25s ease,border-color .25s ease;
+}
+.facts-head__more:hover .facts-head__circle{transform:translate(2px,-2px);border-color:var(--brass)}
+
+.facts-defs{position:absolute;width:0;height:0;overflow:hidden;pointer-events:none}
+.facts{display:flex;gap:22px;align-items:stretch}
+.fact{
+  position:relative;flex:1 1 0;min-width:0;min-height:300px;border-radius:26px;padding:30px;overflow:hidden;
+  background:linear-gradient(145deg,#EEF2F6 0%,#E3E9F1 100%);
+  border:1px solid var(--rule);cursor:pointer;
+  transition:flex .48s cubic-bezier(.22,1,.36,1),border-color .35s ease,box-shadow .4s ease,transform .35s ease;
+}
+.fact--2{background:linear-gradient(145deg,#EBEEF3 0%,#DCE2EC 100%)}
+.fact--3{background:linear-gradient(145deg,#F2EFE6 0%,#E5DFCD 100%)}
+.fact::before,.fact::after{
+  content:"";position:absolute;border-radius:50%;pointer-events:none;
+  background:radial-gradient(circle,rgba(255,255,255,.45) 0%,rgba(255,255,255,0) 70%);
+}
+.fact::before{width:170px;height:170px;left:-25px;bottom:-35px}
+.fact::after{width:120px;height:120px;left:90px;bottom:32px;opacity:.6}
+@media (prefers-color-scheme: dark){
+  .fact{background:linear-gradient(145deg,#172A44 0%,#122238 100%);border-color:rgba(255,255,255,.08)}
+  .fact--2{background:linear-gradient(145deg,#192E49 0%,#13253D 100%)}
+  .fact--3{background:linear-gradient(145deg,#223149 0%,#182438 100%)}
+  .fact::before,.fact::after{background:radial-gradient(circle,rgba(212,182,126,.10) 0%,rgba(212,182,126,0) 70%)}
+}
+.fact.is-active{
+  flex:1.75 1 0;border-color:rgba(168,131,74,.45);
+  box-shadow:0 24px 48px -18px rgba(15,27,45,.28);
+}
+.fact:not(.is-active):hover{border-color:var(--brass)}
+.fact__inner{
+  position:relative;z-index:1;height:100%;display:grid;
+  grid-template-columns:minmax(0,1fr) 0fr;gap:0;align-items:stretch;
+  transition:grid-template-columns .48s cubic-bezier(.22,1,.36,1),gap .48s ease;
+}
+.fact.is-active .fact__inner{grid-template-columns:minmax(0,1.08fr) minmax(0,.92fr);gap:22px}
+.fact__content{display:flex;flex-direction:column;min-width:0}
+.fact__fig{font-size:clamp(32px,3vw,42px);font-weight:500;line-height:1.05;letter-spacing:-.02em;color:var(--head)}
+.fact__title{margin-top:6px;font-size:19px;font-weight:500;line-height:1.25;color:var(--head)}
+.fact__text{
+  margin-top:14px;font-size:15px;line-height:1.55;color:var(--muted);
+  opacity:.72;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden;
+  transition:opacity .35s ease;
+}
+.fact.is-active .fact__text{opacity:1;-webkit-line-clamp:unset;overflow:visible}
+.fact__foot{margin-top:auto;padding-top:22px}
+.fact__more{
+  display:inline-flex;align-items:center;gap:14px;text-decoration:none;
+  font-size:14px;font-weight:500;color:var(--head);
+}
+.fact__arrow{
+  display:inline-flex;align-items:center;justify-content:center;width:38px;height:38px;border-radius:50%;
+  background:rgba(143,163,184,.18);border:1px solid var(--rule);color:var(--head);font-size:16px;
+  transition:background-color .3s ease,color .3s ease,border-color .3s ease,transform .25s ease;
+}
+.fact__arrow .is-diag{display:inline}
+.fact__arrow .is-right{display:none}
+.fact.is-active .fact__arrow{background:#C9A96E;border-color:#C9A96E;color:#16263D}
+.fact.is-active .fact__arrow .is-diag{display:none}
+.fact.is-active .fact__arrow .is-right{display:inline}
+.fact__more:hover .fact__arrow{transform:translateX(2px)}
+.fact__media{
+  min-width:0;overflow:hidden;opacity:0;transform:scale(.95);pointer-events:none;
+  display:flex;align-items:center;justify-content:center;
+  transition:opacity .4s ease,transform .48s cubic-bezier(.22,1,.36,1);
+}
+.fact.is-active .fact__media{opacity:1;transform:scale(1)}
+.fact__svg{display:block;width:100%;height:240px;max-width:210px}
+
+/* ---------- Who we work with ---------- */
+.clients-showcase{margin-top:16px}
+.clients{display:flex;align-items:center;position:relative;padding:56px 0 52px}
+.client{
+  position:relative;z-index:1;flex:1 1 0;min-width:0;height:276px;
+  display:flex;flex-direction:column;justify-content:flex-end;overflow:hidden;
+  padding:28px 26px;color:#F4F1EA;cursor:pointer;text-align:left;
+  border:1px solid rgba(255,255,255,.08);
+  transition:flex .45s cubic-bezier(.22,1,.36,1),height .45s cubic-bezier(.22,1,.36,1),margin .45s cubic-bezier(.22,1,.36,1),box-shadow .45s ease,border-color .35s ease,filter .35s ease;
+}
+.client:not(.is-active):hover{filter:brightness(1.08);z-index:2}
+.client--1{background:linear-gradient(155deg,#25446E 0%,#172D4B 58%,#0D1B2E 100%)}
+.client--2{background:linear-gradient(155deg,#5B4324 0%,#332515 58%,#17110A 100%)}
+.client--3{background:linear-gradient(155deg,#214447 0%,#142C2F 58%,#0B191B 100%)}
+.client--4{background:linear-gradient(155deg,#2E3654 0%,#1B2136 58%,#0F1320 100%)}
+.client__img{
+  position:absolute;inset:0;width:100%;height:100%;object-fit:cover;pointer-events:none;
+  filter:brightness(.76) saturate(.9);
+  transition:transform .6s cubic-bezier(.22,1,.36,1),filter .4s ease;
+}
+.client:not(.is-active):hover .client__img{filter:brightness(.88) saturate(.98)}
+.client.is-active .client__img{filter:brightness(.92) saturate(1.02);transform:scale(1.04)}
+.client::after{
+  content:"";position:absolute;inset:0;pointer-events:none;
+  background:linear-gradient(180deg,rgba(10,18,30,.12) 0%,rgba(10,18,30,.46) 46%,rgba(8,14,24,.93) 100%);
+}
+.client__body{position:relative;z-index:2}
+.client__badge{
+  display:inline-flex;align-items:center;justify-content:center;width:32px;height:32px;margin-bottom:14px;
+  background:rgba(244,241,234,.12);border:1px solid rgba(212,182,126,.45);
+  color:#F4F1EA;font-size:12px;font-weight:500;letter-spacing:.08em;
+  transition:background-color .3s ease,color .3s ease,border-color .3s ease;
+}
+.client h3{margin:0;font-size:20px;font-weight:500;line-height:1.22;color:#F4F1EA;transition:font-size .35s ease}
+.client__sub{margin-top:6px;font-size:13.5px;font-weight:400;line-height:1.35;color:var(--champagne)}
+.client__text{
+  margin-top:0;max-height:0;opacity:0;overflow:hidden;font-size:15px;line-height:1.55;color:#DCE3EC;
+  transition:max-height .42s cubic-bezier(.22,1,.36,1),opacity .32s ease,margin-top .35s ease;
+}
+.client.is-active{
+  flex:1.48 1 0;min-height:404px;height:auto;margin:0 -10px;padding:34px 30px;z-index:4;
+  border-color:rgba(212,182,126,.4);
+  box-shadow:0 32px 64px -14px rgba(15,27,45,.52),0 14px 28px -10px rgba(15,27,45,.28);
+}
+.client:first-child.is-active{margin-left:0}
+.client:last-child.is-active{margin-right:0}
+.client.is-active .client__badge{background:#F4F1EA;border-color:#F4F1EA;color:#16263D}
+.client.is-active h3{font-size:25px}
+.client.is-active .client__sub{font-size:14.5px;margin-top:6px}
+.client.is-active .client__text{margin-top:14px;max-height:220px;opacity:1}
+
+.clients__controls{
+  display:flex;align-items:center;justify-content:flex-end;gap:28px;margin-top:4px;
+}
+.clients__track{position:relative;width:230px;height:2px;background:var(--rule);overflow:hidden}
+.clients__fill{
+  position:absolute;top:0;left:0;bottom:0;width:50%;background:var(--brass);
+  transition:width .4s cubic-bezier(.22,1,.36,1);
+}
+.clients__pager{display:flex;align-items:baseline;gap:14px}
+.clients__num{
+  background:none;border:0;padding:4px 3px;font:inherit;font-size:14px;font-weight:400;line-height:1;
+  color:var(--muted);opacity:.7;cursor:pointer;transition:font-size .25s ease,color .25s ease,opacity .25s ease;
+}
+.clients__num:hover{opacity:1;color:var(--head)}
+.clients__num.is-active{font-size:32px;font-weight:500;color:var(--head);opacity:1}
+
+/* ---------- What we do ---------- */
+.services-bento{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px;margin-bottom:52px}
+.bento-card{
+  background:var(--surface);border:1px solid var(--rule);border-radius:26px;padding:30px;
+  display:flex;flex-direction:column;justify-content:space-between;min-height:380px;
+}
+.bento-icon{width:34px;height:34px;color:var(--head);flex:none}
+.bento-copy{margin-top:22px;font-size:15.5px;line-height:1.58;color:var(--ink)}
+.bento-meta{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin-top:24px}
+.bento-meta__item{display:flex;align-items:center;gap:8px;font-size:12.5px;line-height:1.3;color:var(--muted)}
+.bento-meta__item svg{flex:none;color:var(--head)}
+.bento-actions{display:flex;align-items:center;gap:10px;margin-top:28px}
+.bento-pill{
+  display:inline-flex;align-items:center;justify-content:center;height:46px;padding:0 26px;border-radius:999px;
+  background:var(--btn-bg);color:var(--btn-fg);font-size:14.5px;font-weight:500;text-decoration:none;
+  transition:opacity .2s ease;
+}
+.bento-pill:hover{opacity:.88}
+.bento-circle{
+  display:inline-flex;align-items:center;justify-content:center;width:46px;height:46px;border-radius:50%;
+  background:var(--btn-bg);color:var(--btn-fg);text-decoration:none;font-size:17px;
+  transition:transform .25s ease,opacity .2s ease;
+}
+.bento-circle:hover{opacity:.88;transform:translate(2px,-2px)}
+.bento-card--photo{
+  position:relative;padding:28px;overflow:hidden;border-radius:26px;min-height:380px;border:1px solid var(--rule);
+  display:flex;flex-direction:column;justify-content:flex-start;
+}
+.bento-card--photo img{
+  position:absolute;inset:0;width:100%;height:100%;object-fit:cover;
+  transition:transform .6s cubic-bezier(.22,1,.36,1);
+}
+.bento-card--photo:hover img{transform:scale(1.04)}
+.bento-card--photo::after{
+  content:"";position:absolute;inset:0;pointer-events:none;
+  background:linear-gradient(180deg,rgba(12,22,38,.58) 0%,rgba(12,22,38,.08) 46%,rgba(12,22,38,.28) 100%);
+}
+.bento-card--photo h3{
+  position:relative;z-index:1;margin:0;font-size:26px;font-weight:400;line-height:1.15;
+  color:#F4F1EA;text-shadow:0 2px 12px rgba(0,0,0,.3);
+}
+.bento-fan{
+  position:relative;display:flex;align-items:center;justify-content:center;
+  padding:22px 8px 12px;min-height:210px;
+}
+.bento-thumb{
+  width:98px;height:122px;border-radius:14px;overflow:hidden;flex:none;
+  border:2px solid var(--surface);box-shadow:0 14px 28px rgba(10,20,36,.26);
+  transition:transform .38s cubic-bezier(.22,1,.36,1);
+}
+.bento-thumb img{display:block;width:100%;height:100%;object-fit:cover}
+.bento-thumb--1{transform:translateX(14px) translateY(8px) rotate(-3deg);z-index:1}
+.bento-thumb--2{transform:translateY(-2px) rotate(4deg);z-index:2}
+.bento-thumb--3{transform:translateX(-12px) translateY(-10px) rotate(13deg);z-index:3}
+.bento-card--collage:hover .bento-thumb--1{transform:translateX(6px) translateY(6px) rotate(-6deg)}
+.bento-card--collage:hover .bento-thumb--2{transform:translateY(-6px) rotate(2deg)}
+.bento-card--collage:hover .bento-thumb--3{transform:translateX(-4px) translateY(-12px) rotate(16deg)}
+.bento-caption{margin-top:16px;font-size:15.5px;line-height:1.58;color:var(--ink)}
+
+.services__line{font-size:21px;font-weight:400;line-height:1.45;color:var(--head);margin-bottom:28px;max-width:48ch}
+.services-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:28px 36px;padding-top:34px;border-top:1px solid var(--rule)}
+.service{padding:0 0 22px;border-bottom:1px solid var(--rule)}
+.service p{margin-top:8px;font-size:16px;color:var(--muted)}
+
+/* ---------- How we work ---------- */
+.head--center{text-align:center;margin-bottom:44px}
+.head--center h2{margin-left:auto;margin-right:auto}
+.label--lines{display:inline-flex;align-items:center;gap:14px}
+.label--lines::before,.label--lines::after{content:"";width:28px;height:1px;background:var(--brass);opacity:.75}
+
+.process-stage{position:relative;min-height:360px;margin-top:12px}
+.process-wave{position:absolute;inset:0;width:100%;height:100%;pointer-events:none;overflow:visible}
+.process-hex{
+  position:absolute;z-index:2;width:68px;height:68px;display:flex;align-items:center;justify-content:center;
+  transform:translate(-50%,-50%);pointer-events:none;
+  filter:drop-shadow(0 12px 24px rgba(10,20,36,.22));
+  transition:transform .35s cubic-bezier(.22,1,.36,1);
+}
+.process-hex--1{left:16.2%;top:72.9%}
+.process-hex--2{left:51.8%;top:21.2%}
+.process-hex--3{left:85.5%;top:36.5%}
+.process-hex__bg{position:absolute;inset:0;width:100%;height:100%}
+.process-hex__bg path{fill:var(--surface);stroke:var(--rule)}
+@media (prefers-color-scheme: dark){
+  .process-hex__bg path{fill:#1E3554;stroke:rgba(212,182,126,.48)}
+}
+.process-hex__ico{position:relative;z-index:1;width:22px;height:22px;color:var(--accent-text)}
+
+.process-steps{list-style:none;margin:0;padding:0}
+.process-step{position:absolute;z-index:2;width:28%}
+.process-step--1{left:3.5%;top:12px}
+.process-step--2{left:36.5%;top:192px}
+.process-step--3{left:70.5%;top:210px}
+.process-step__head{position:relative;display:flex;align-items:flex-end;gap:12px;margin-bottom:8px}
+.process-step__n{
+  position:relative;z-index:0;font-size:82px;font-weight:600;line-height:.78;letter-spacing:-.04em;
+  color:var(--head);opacity:.08;user-select:none;pointer-events:none;
+}
+.process-step h3{position:relative;z-index:1;margin:0;font-size:21px;font-weight:500;color:var(--head)}
+.process-step p{margin-top:8px;font-size:15.5px;line-height:1.55;color:var(--muted)}
+.process-step__badge-mobile{display:none}
+.after-steps{margin-top:36px;text-align:center}
+
+/* ---------- Experience ---------- */
+.cases{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px}
+.case{display:flex;flex-direction:column;background:var(--surface);border:1px solid var(--rule);overflow:hidden}
+.case__media{aspect-ratio:16/10;overflow:hidden;border-bottom:1px solid var(--rule);background:var(--mist)}
+.case__media img{display:block;width:100%;height:100%;object-fit:cover;transition:transform .5s cubic-bezier(.22,1,.36,1)}
+.case:hover .case__media img{transform:scale(1.03)}
+.case__body{display:flex;flex-direction:column;gap:14px;padding:28px}
+.case__tag{font-size:14px;font-weight:500;letter-spacing:.02em;color:var(--accent-text)}
+.case p{font-size:16.5px;color:var(--muted)}
+
+/* ---------- Testimonials ---------- */
+.quotes-head{text-align:center;max-width:560px;margin:0 auto}
+.quotes-head h2{margin-left:auto;margin-right:auto}
+.quotes-proof{
+  display:inline-flex;align-items:center;justify-content:center;flex-wrap:wrap;gap:10px;
+  margin-top:16px;font-size:15px;color:var(--muted);
+}
+.quotes-proof__brand{display:inline-flex;align-items:center;gap:6px;font-weight:500;color:var(--head)}
+.quotes-proof__star{width:18px;height:18px;color:#C9A96E}
+
+.quotes-layout{
+  display:grid;grid-template-columns:250px minmax(0,1fr);gap:48px;align-items:center;
+  width:100%;margin-top:56px;
+  padding-left:max(28px,calc((100% - 1200px) / 2 + 28px));
+  padding-right:0;
+}
+.quotes-side__mark{width:46px;height:38px;color:var(--muted);opacity:.45}
+.quotes-side__title{margin-top:18px;font-size:25px;font-weight:400;line-height:1.25;color:var(--head)}
+.quotes-nav{display:flex;align-items:center;gap:12px;margin-top:28px}
+.quotes-nav__btn{
+  background:none;border:0;padding:6px;color:var(--head);font-size:18px;line-height:1;cursor:pointer;
+  opacity:.75;transition:opacity .2s ease,transform .2s ease;
+}
+.quotes-nav__btn:hover{opacity:1}
+.quotes-nav__track{position:relative;flex:1;height:2px;background:var(--rule);overflow:hidden}
+.quotes-nav__fill{
+  position:absolute;top:0;left:0;bottom:0;width:33.33%;background:var(--brass);
+  transition:transform .4s cubic-bezier(.22,1,.36,1),width .4s cubic-bezier(.22,1,.36,1);
+}
+
+.quotes-viewport{overflow:hidden;padding:6px 0 12px 4px}
+.quotes-track{display:flex;gap:24px;padding-right:28px;transition:transform .48s cubic-bezier(.22,1,.36,1)}
+.quote-item{flex:0 0 clamp(320px,31vw,440px);min-width:0;margin:0}
+.quote-bubble{
+  position:relative;display:flex;flex-direction:column;justify-content:space-between;min-height:220px;
+  padding:28px 26px 24px;background:var(--surface);border:1px solid var(--rule);border-radius:16px;
+  box-shadow:0 18px 36px -18px rgba(10,20,36,.24);
+}
+.quote-bubble blockquote{margin:0;font-size:16.5px;font-weight:400;line-height:1.6;color:var(--ink)}
+.quote-stars{display:flex;align-items:center;gap:4px;margin-top:22px;color:#C9A96E}
+.quote-tail{position:absolute;left:28px;bottom:-19px;width:28px;height:20px;pointer-events:none}
+.quote-author{display:flex;align-items:center;gap:12px;margin-top:26px;padding-left:14px}
+.quote-avatar{
+  width:44px;height:44px;border-radius:50%;flex:none;display:flex;align-items:center;justify-content:center;
+  background:var(--mist);border:1px solid var(--brass);color:var(--head);
+  font-size:13px;font-weight:500;letter-spacing:.05em;
+}
+.quote-meta b{display:block;font-size:15px;font-weight:500;line-height:1.25;color:var(--head)}
+.quote-meta span{display:block;margin-top:2px;font-size:13.5px;color:var(--muted)}
+
+/* ---------- Team ---------- */
+.team{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px}
+.member{padding:24px;background:var(--surface);border:1px solid var(--rule)}
+.member__photo{aspect-ratio:4/5;display:flex;align-items:center;justify-content:center;margin-bottom:18px;overflow:hidden;background:var(--mist);color:var(--muted);font-size:14px}
+.member__photo img{display:block;width:100%;height:100%;object-fit:cover;object-position:50% 18%}
+.member__photo--crop img{transform:scale(1.12);transform-origin:50% 28%}
+.member__role{margin-top:4px;font-size:15px;font-weight:500;color:var(--accent-text)}
+.member__bio{margin-top:12px;font-size:16px;color:var(--muted)}
+.member a{display:inline-block;margin-top:14px;font-size:15px;font-weight:500}
+.statement{margin:56px 0 0;max-width:44em;border-left:2px solid var(--brass);padding-left:26px}
+.statement p{font-size:22px;font-weight:300;line-height:1.5;color:var(--head)}
+.statement footer{margin-top:14px;font-size:15px;color:var(--muted)}
+
+/* ---------- FAQ ---------- */
+.faq-head{text-align:center;max-width:620px;margin:0 auto 52px}
+.faq-head h2{margin-left:auto;margin-right:auto}
+.faq-head .lede{margin:14px auto 0;font-size:17.5px}
+.faq-layout{display:grid;grid-template-columns:minmax(280px,340px) minmax(0,1fr);gap:36px;align-items:stretch}
+.faq-card{
+  position:relative;overflow:hidden;border-radius:22px;padding:42px 28px 30px;
+  display:flex;flex-direction:column;align-items:center;justify-content:space-between;text-align:center;
+  color:#F4F1EA;
+  background:
+    radial-gradient(circle at 86% 90%,rgba(201,169,110,.34),transparent 56%),
+    linear-gradient(155deg,#1F3A5F 0%,#22446B 52%,#34525B 100%);
+  border:1px solid rgba(212,182,126,.25);
+  box-shadow:0 24px 48px -20px rgba(10,20,36,.38);
+}
+.faq-card__wm{position:absolute;right:-24px;bottom:48px;width:180px;height:180px;opacity:.08;pointer-events:none}
+.faq-card__top{position:relative;z-index:1;display:flex;flex-direction:column;align-items:center}
+.faq-card__ico{width:70px;height:62px;margin-bottom:24px;color:#F4F1EA}
+.faq-card h3{margin:0;font-size:27px;font-weight:400;line-height:1.2;color:#F4F1EA}
+.faq-card p{margin-top:14px;font-size:14.5px;line-height:1.58;color:#DCE4EE;max-width:26ch}
+.faq-card__btn{
+  position:relative;z-index:1;display:inline-flex;align-items:center;justify-content:center;
+  width:100%;height:50px;margin-top:32px;border-radius:999px;
+  background:#F4F1EA;color:#16263D;font-size:15px;font-weight:500;text-decoration:none;
+  transition:transform .2s ease,background-color .2s ease;
+}
+.faq-card__btn:hover{background:#FFFFFF;transform:translateY(-1px)}
+
+.faq{display:flex;flex-direction:column;gap:14px}
+.faq details{
+  border:1px solid var(--rule);border-radius:14px;padding:0 24px;background:var(--mist);
+  transition:background-color .25s ease,border-color .25s ease,box-shadow .25s ease;
+}
+.faq details[open]{
+  background:var(--surface);border-color:rgba(168,131,74,.45);
+  box-shadow:0 12px 28px -18px rgba(10,20,36,.22);
+}
+@media (prefers-color-scheme: dark){
+  .faq details[open]{background:#192E4A;border-color:rgba(212,182,126,.42)}
+}
+.faq summary{
+  display:flex;align-items:center;justify-content:space-between;gap:20px;padding:21px 0;
+  list-style:none;cursor:pointer;font-size:18.5px;font-weight:500;line-height:1.35;color:var(--head);
+}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"+";flex:none;font-size:26px;font-weight:300;line-height:1;color:var(--head)}
+.faq details[open] summary::after{content:"\2212"}
+.faq details p{padding-bottom:22px;max-width:44em;font-size:16px;line-height:1.6;color:var(--muted)}
+
+/* ---------- Contact ---------- */
+.contact{
+  position:relative;overflow:hidden;color:var(--on-navy);
+  background:
+    radial-gradient(circle at 12% 18%,rgba(201,169,110,.14),transparent 46%),
+    radial-gradient(circle at 88% 85%,rgba(201,169,110,.16),transparent 48%),
+    linear-gradient(155deg,#152A46 0%,#1F3A5F 52%,#112238 100%);
+}
+.contact__wm{position:absolute;left:-40px;bottom:-40px;width:280px;height:280px;opacity:.05;pointer-events:none}
+.contact .label{color:var(--champagne)}
+.contact h2{color:var(--on-navy)}
+.contact__grid{position:relative;z-index:1;display:grid;grid-template-columns:minmax(0,.95fr) minmax(0,1.05fr);gap:52px;align-items:stretch}
+.contact__intro{display:flex;flex-direction:column;justify-content:space-between}
+.contact__text{margin-top:18px;max-width:30em;font-size:18px;font-weight:300;line-height:1.65;color:var(--on-navy-muted)}
+.callbox{
+  margin-top:32px;padding:28px;border-radius:22px;
+  background:radial-gradient(circle at 90% 90%,rgba(201,169,110,.20),transparent 62%),rgba(255,255,255,.04);
+  border:1px solid rgba(212,182,126,.28);
+  box-shadow:0 20px 44px -22px rgba(6,14,26,.55);
+}
+.callbox__kicker{display:inline-flex;align-items:center;gap:8px;font-size:12.5px;font-weight:500;letter-spacing:.12em;text-transform:uppercase;color:var(--champagne)}
+.callbox p{margin:10px 0 20px;font-size:16.5px;color:var(--on-navy)}
+.callbox__actions{display:flex;align-items:center;gap:10px}
+.callbox__actions .btn--gold{border-radius:999px;padding:0 28px;min-height:46px}
+.callbox__circle{
+  display:inline-flex;align-items:center;justify-content:center;width:46px;height:46px;border-radius:50%;
+  background:rgba(244,241,234,.12);border:1px solid rgba(212,182,126,.4);color:var(--on-navy);
+  text-decoration:none;font-size:16px;transition:background-color .2s ease,border-color .2s ease,transform .25s ease;
+}
+.callbox__circle:hover{background:#C9A96E;border-color:#C9A96E;color:#16263D;transform:translate(2px,-2px)}
+.contact__details{
+  margin:30px 0 0;padding:22px 0 0;list-style:none;border-top:1px solid rgba(244,241,234,.14);
+  display:flex;flex-wrap:wrap;gap:14px 26px;font-size:14.5px;color:var(--on-navy-muted);
+}
+.contact__details li{display:flex;align-items:center;gap:9px;min-width:0}
+.contact__details svg{flex:none;color:var(--champagne)}
+.contact__details a{text-decoration:none}
+.contact__details a:hover{color:var(--on-navy);text-decoration:underline}
+
+.contact-card{
+  border-radius:24px;padding:36px 34px;
+  background:rgba(12,23,40,.52);border:1px solid rgba(212,182,126,.22);
+  box-shadow:0 24px 54px -20px rgba(6,14,26,.55);
+  backdrop-filter:blur(8px);
+}
+.contact-card__title{margin:0 0 22px;font-size:22px;font-weight:400;color:var(--on-navy)}
+.form{display:grid;gap:18px}
+.form__row{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+.field{display:grid;gap:7px}
+.field label{font-size:14px;font-weight:500;color:var(--on-navy-muted)}
+.field input,.field textarea{
+  width:100%;min-height:48px;padding:0 16px;border-radius:12px;
+  background:rgba(255,255,255,.05);border:1px solid rgba(143,163,184,.35);
+  color:var(--on-navy);font:inherit;font-size:15.5px;
+  transition:border-color .2s ease,background-color .2s ease;
+}
+.field input:focus,.field textarea:focus{outline:none;border-color:var(--champagne);background:rgba(255,255,255,.08)}
+.field textarea{min-height:132px;padding:12px 16px;resize:vertical}
+.consent{display:flex;gap:12px;align-items:flex-start;font-size:13.5px;line-height:1.5;color:var(--on-navy-muted)}
+.consent input{flex:none;width:18px;height:18px;margin-top:2px;accent-color:#C9A96E}
+.form .btn{justify-self:start;border-radius:999px;padding:0 32px;min-height:50px}
+.form__done{display:none;padding:24px;border-radius:16px;border:1px solid var(--champagne);background:rgba(201,169,110,.08);font-size:18px}
+.form.is-sent > *:not(.form__done){display:none}
+.form.is-sent .form__done{display:block}
+
+/* ---------- Footer ---------- */
+.site-footer{padding:56px 0 36px;font-size:15px;color:var(--muted)}
+.footer__grid{display:grid;grid-template-columns:1.6fr 1fr 1fr 1fr;gap:40px}
+.footer__about{max-width:28em;margin-top:16px}
+.footer__brand{display:flex;align-items:center;gap:12px;color:var(--head);font-weight:500;letter-spacing:.2em;font-size:15px}
+.site-footer h4{margin:0 0 12px;font-size:15px;font-weight:500;color:var(--head)}
+.site-footer ul{list-style:none;margin:0;padding:0}
+.site-footer li + li{margin-top:8px}
+.site-footer a{text-decoration:none}
+.site-footer a:hover{text-decoration:underline}
+.footer__legal{display:flex;flex-wrap:wrap;justify-content:space-between;gap:16px;margin-top:44px;padding-top:22px;border-top:1px solid var(--rule)}
+.footer__legal nav{display:flex;flex-wrap:wrap;gap:24px}
+
+/* ---------- Smaller screens ---------- */
+@media (max-width:980px){
+  .site-header .btn{display:none}
+  .menu-btn{display:inline-flex}
+  .nav{display:none;position:absolute;top:100%;left:0;right:0;flex-direction:column;gap:0;padding:4px 28px 16px;background:var(--navy);border-top:1px solid var(--navy-rule)}
+  .nav.is-open{display:flex}
+  .nav a{padding:13px 0;border-bottom:1px solid var(--navy-rule)}
+}
+@media (max-width:900px){
+  .band{padding-top:72px;padding-bottom:72px}
+  .hero__grid{grid-template-columns:1fr;padding-top:28px;padding-bottom:44px}
+  .hero__mark{display:none}
+  .hero__bottom{flex-direction:column;align-items:stretch;gap:24px;padding-bottom:28px}
+  .hero__tabs{max-width:none;gap:16px}
+  .facts-head{flex-direction:column;align-items:flex-start;gap:18px;margin-bottom:28px}
+  .facts{flex-direction:column;gap:16px}
+  .fact,.fact.is-active{flex:none;width:100%;min-height:0}
+  .services-bento,.services-grid,.contact__grid{grid-template-columns:1fr;gap:28px}
+  .bento-card,.bento-card--photo{min-height:320px}
+  .cases,.team,.quotes-layout,.faq-layout{grid-template-columns:1fr;gap:32px}
+  .quotes-layout{padding-left:28px;padding-right:28px}
+  .quotes-viewport{padding:6px 4px 12px}
+  .quotes-track{padding-right:0}
+  .quote-item{flex:0 0 100%}
+  .process-stage{min-height:0}
+  .process-wave,.process-hex{display:none}
+  .process-steps{display:grid;gap:24px;border-left:1px solid var(--brass);padding-left:24px}
+  .process-step,.process-step--1,.process-step--2,.process-step--3{position:static;width:auto;left:auto;top:auto}
+  .process-step__n{font-size:48px}
+  .after-steps{text-align:left}
+  .clients{flex-direction:column;align-items:stretch;gap:12px;padding:12px 0 24px}
+  .client,.client.is-active{flex:none;width:100%;height:auto;min-height:0;margin:0;padding:22px 24px}
+  .client.is-active{padding:28px 24px;box-shadow:0 22px 44px -12px rgba(15,27,45,.42)}
+  .client.is-active h3{font-size:22px}
+  .clients__controls{justify-content:space-between;gap:16px}
+  .clients__track{flex:1;max-width:220px}
+  .footer__grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:640px){
+  body{font-size:17px}
+  .wrap,.quotes-layout{padding-left:20px;padding-right:20px}
+  .hero__rail{padding-left:18px}
+  .hero__tabs{grid-template-columns:1fr;gap:12px}
+  .hero__connect-line{width:36px}
+  .fact{padding:24px;border-radius:22px}
+  .fact.is-active .fact__inner{grid-template-columns:1fr;gap:18px}
+  .fact__svg{height:200px;max-width:180px}
+  .contact-card{padding:26px 22px;border-radius:20px}
+  .form__row,.footer__grid{grid-template-columns:1fr}
+  .eyebrow{letter-spacing:.18em;font-size:12px}
+  .eyebrow::before{width:24px}
+}
+@media (max-width:360px){
+  h1{font-size:29px}
+}
+@media (prefers-reduced-motion: reduce){
+  html{scroll-behavior:auto}
+  *,*::before,*::after{animation:none !important;transition:none !important}
+}
+</style>
+</head>
+<body>
+
+<!-- =====================================================================
+     FIRST SCREEN
+     ===================================================================== -->
+<div class="hero" id="top">
+  <div class="hero__slides" id="heroSlides" aria-hidden="true">
+    <img class="hero__bg is-active" src="images/hero-global-markets.jpg" alt="">
+    <img class="hero__bg" src="images/services-complex-terrain.avif" alt="">
+    <img class="hero__bg" src="images/client-hospital-groups.webp" alt="">
+  </div>
+  <svg class="hero__lines fade" viewBox="0 0 1440 820" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+    <path class="flow" d="M-40 470 C 260 420, 460 540, 760 480 S 1240 400, 1480 460" fill="none" stroke="#F4F1EA" stroke-opacity=".11" stroke-dasharray="3 9"/>
+    <path class="flow" style="animation-duration:12s" d="M-40 530 C 280 480, 480 600, 780 540 S 1250 470, 1480 520" fill="none" stroke="#F4F1EA" stroke-opacity=".10" stroke-dasharray="3 9"/>
+    <path class="flow" style="animation-duration:14s" d="M-40 590 C 300 540, 500 660, 800 600 S 1260 540, 1480 580" fill="none" stroke="#F4F1EA" stroke-opacity=".09" stroke-dasharray="3 9"/>
+    <path class="flow" style="animation-duration:16s" d="M-40 650 C 320 600, 520 720, 820 660 S 1270 610, 1480 640" fill="none" stroke="#F4F1EA" stroke-opacity=".08" stroke-dasharray="3 9"/>
+    <path class="flow" style="animation-duration:18s" d="M-40 710 C 340 660, 540 780, 840 720 S 1280 680, 1480 700" fill="none" stroke="#F4F1EA" stroke-opacity=".07" stroke-dasharray="3 9"/>
+  </svg>
+
+  <header class="site-header wrap">
+    <a class="brand" href="#top" aria-label="Vantage Advisory, home">
+      <svg width="38" height="38" viewBox="0 0 100 100" aria-hidden="true">
+        <path class="draw" style="--d:.2s;animation-duration:1.2s" pathLength="100" d="M14 24 L50 88 L78 22" fill="none" stroke="#F4F1EA" stroke-width="8" stroke-linecap="square" stroke-linejoin="miter"/>
+        <path class="peak--once" d="M84 4 L91 11 L84 18 L77 11 Z" fill="#C9A96E"/>
+      </svg>
+      <span class="brand__name"><b>VANTAGE</b><small>ADVISORY</small></span>
+    </a>
+    <nav class="nav" id="nav" aria-label="Main">
+      <a href="#clients">Who we work with</a>
+      <a href="#services">What we do</a>
+      <a href="#approach">How we work</a>
+      <a href="#experience">Experience</a>
+      <a href="#team">Team</a>
+    </nav>
+    <a class="btn btn--outline-light" href="#contact">Discuss an opportunity</a>
+    <button class="menu-btn" type="button" aria-expanded="false" aria-controls="nav" id="menuBtn">Menu</button>
+  </header>
+
+  <div class="hero__grid wrap">
+    <div class="hero__content" id="heroSlider">
+      <div class="hero__counter rise" style="--d:.05s" aria-live="polite">
+        <span id="heroSlideCurrent">01</span><small>/03</small>
+      </div>
+      <div class="hero__rail">
+        <div class="hero__panels-wrap">
+          <div class="hero__panels" id="heroPanels">
+            <div class="hero__panel is-active" data-hero-slide="0">
+              <p class="eyebrow">STRATEGIC ADVISORY · MEDTECH &amp; HEALTH SYSTEMS</p>
+              <h1>
+                <span class="line">Commercial scale</span>
+                <span class="line">in <span class="rot" id="rot">complex</span></span>
+                <span class="line">markets.</span>
+              </h1>
+              <p class="hero__sub">Vantage is a strategic partner to MedTech, diagnostics and life sciences companies, investors and health systems. We bring structure to complex markets: a clear vision, a roadmap, and the right model for coverage expansion and international business growth.</p>
+            </div>
+            <div class="hero__panel" data-hero-slide="1" aria-hidden="true">
+              <p class="eyebrow">COMMERCIAL STRATEGY · COVERAGE EXPANSION</p>
+              <h2 class="hero__h1">
+                <span class="line">Structured growth</span>
+                <span class="line">across <span style="color:var(--champagne);font-weight:400">emerging</span></span>
+                <span class="line">territories.</span>
+              </h2>
+              <p class="hero__sub">We turn decentralized and fragmented geographies into executable commercial roadmaps—balancing direct, hybrid and indirect distributor frameworks across Africa, the Middle East, CEE, Latin America and Asia Pacific.</p>
+            </div>
+            <div class="hero__panel" data-hero-slide="2" aria-hidden="true">
+              <p class="eyebrow">M&amp;A DUE DILIGENCE · HEALTH SYSTEMS</p>
+              <h2 class="hero__h1">
+                <span class="line">Independent insight</span>
+                <span class="line">for <span style="color:var(--champagne);font-weight:400">lasting</span></span>
+                <span class="line">decisions.</span>
+              </h2>
+              <p class="hero__sub">From pre-deal commercial due diligence for private equity to ten-year medical technology planning for hospital groups and health authorities, every mandate is led directly by senior MedTech executives.</p>
+            </div>
+          </div>
+        </div>
+        <div class="hero__cta rise" style="--d:.35s">
+          <a class="btn btn--gold" href="#contact">Discuss an opportunity</a>
+          <div class="hero__arrows" aria-label="Hero slide controls">
+            <button class="hero__arrow" type="button" id="heroPrev" aria-label="Previous slide">&#8592;</button>
+            <button class="hero__arrow" type="button" id="heroNext" aria-label="Next slide">&#8594;</button>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="hero__mark" aria-hidden="true">
+      <svg viewBox="0 0 400 400">
+        <circle class="spin" cx="200" cy="200" r="190" fill="none" stroke="#F4F1EA" stroke-opacity=".2" stroke-dasharray="2 8"/>
+        <circle class="spin spin--rev" cx="200" cy="200" r="150" fill="none" stroke="#D4B67E" stroke-opacity=".45" stroke-dasharray="60 18 4 18"/>
+        <g class="orbit"><circle cx="200" cy="10" r="4" fill="#C9A96E"/></g>
+        <path class="draw" style="--d:.3s" pathLength="100" d="M70 316 L330 316" fill="none" stroke="#F4F1EA" stroke-opacity=".28"/>
+        <path class="draw" style="--d:.6s;animation-duration:2s" pathLength="100" d="M122 118 L200 288 L264 136" fill="none" stroke="#F4F1EA" stroke-width="15" stroke-linecap="square" stroke-linejoin="miter"/>
+        <circle class="ping" cx="288" cy="92" r="20" fill="none" stroke="#C9A96E" stroke-width="1.5"/>
+        <path class="peak" d="M288 72 L308 92 L288 112 L268 92 Z" fill="#C9A96E"/>
+      </svg>
+    </div>
+  </div>
+
+  <div class="hero__bottom wrap">
+    <div class="hero__connect">
+      <span>CONNECT WITH</span>
+      <span class="hero__connect-line" aria-hidden="true"></span>
+      <div class="hero__links">
+        <a href="mailto:contact@vantageadvisory.ma" aria-label="Email Vantage Advisory" title="Email">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg>
+        </a>
+        <a href="#experience" aria-label="Our experience" title="Experience">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3a14 14 0 0 1 0 18M12 3a14 14 0 0 0 0 18"/></svg>
+        </a>
+        <a href="#contact" aria-label="Book a call or send a message" title="Contact">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6A19.79 19.79 0 0 1 2.12 4.18 2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.12.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.58 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+        </a>
+      </div>
+    </div>
+    <div class="hero__tabs" role="tablist" aria-label="Featured advisory pillars">
+      <button class="hero__tab is-active" type="button" data-hero-target="0" role="tab" aria-selected="true">
+        <b>01</b>
+        <span>Commercial scale<br>in complex markets</span>
+      </button>
+      <button class="hero__tab" type="button" data-hero-target="1" role="tab" aria-selected="false">
+        <b>02</b>
+        <span>Coverage expansion<br>&amp; partner models</span>
+      </button>
+      <button class="hero__tab" type="button" data-hero-target="2" role="tab" aria-selected="false">
+        <b>03</b>
+        <span>Due diligence<br>&amp; health systems</span>
+      </button>
+    </div>
+  </div>
+
+  <div class="ticker-band" aria-hidden="true">
+    <div class="ticker">
+      <ul>
+        <li>COVERAGE EXPANSION</li><li>INTERNATIONAL BUSINESS GROWTH</li><li>GO-TO-MARKET</li><li>COMMERCIAL OPERATIONS</li><li>OPERATING MODEL</li><li>M&amp;A &amp; DUE DILIGENCE</li><li>HEALTH SYSTEMS</li><li>AFRICA</li><li>MIDDLE EAST &amp; GCC</li><li>CENTRAL &amp; EASTERN EUROPE</li><li>LATIN AMERICA</li><li>ASIA PACIFIC</li>
+      </ul>
+      <ul>
+        <li>COVERAGE EXPANSION</li><li>INTERNATIONAL BUSINESS GROWTH</li><li>GO-TO-MARKET</li><li>COMMERCIAL OPERATIONS</li><li>OPERATING MODEL</li><li>M&amp;A &amp; DUE DILIGENCE</li><li>HEALTH SYSTEMS</li><li>AFRICA</li><li>MIDDLE EAST &amp; GCC</li><li>CENTRAL &amp; EASTERN EUROPE</li><li>LATIN AMERICA</li><li>ASIA PACIFIC</li>
+      </ul>
+    </div>
+  </div>
+</div>
+
+<main>
+
+<!-- =====================================================================
+     KEY FACTS
+     ===================================================================== -->
+<section class="band" id="facts" aria-labelledby="facts-title" style="padding-bottom:0">
+  <svg class="facts-defs" aria-hidden="true">
+    <defs>
+      <clipPath id="factShape">
+        <path d="M 28,6 H 212 Q 232,6 232,26 V 114 Q 232,140 202,150 Q 232,160 232,186 V 274 Q 232,294 212,294 H 28 Q 8,294 8,274 V 186 Q 8,160 38,150 Q 8,140 8,114 V 26 Q 8,6 28,6 Z"/>
+      </clipPath>
+    </defs>
+  </svg>
+  <div class="wrap">
+    <div class="facts-head">
+      <div>
+        <p class="label">Key facts</p>
+        <h2 class="facts-head__title" id="facts-title">Senior-led advisory<span>for complex markets</span></h2>
+      </div>
+      <a class="facts-head__more" href="#approach">
+        <span>Read more</span>
+        <span class="facts-head__circle" aria-hidden="true">&#8599;</span>
+      </a>
+    </div>
+    <div class="facts" id="factsRow">
+      <article class="fact fact--1 is-active" tabindex="0" aria-expanded="true">
+        <div class="fact__inner">
+          <div class="fact__content">
+            <div class="fact__fig">100%</div>
+            <h3 class="fact__title">Senior-led</h3>
+            <p class="fact__text">You work directly with experienced executives. No hand-offs.</p>
+            <div class="fact__foot">
+              <a class="fact__more" href="#team">
+                <span>Read More</span>
+                <span class="fact__arrow" aria-hidden="true"><span class="is-diag">&#8599;</span><span class="is-right">&#8594;</span></span>
+              </a>
+            </div>
+          </div>
+          <div class="fact__media" aria-hidden="true">
+            <svg class="fact__svg" viewBox="0 0 240 300">
+              <image href="images/client-medtech-manufacturers.avif" x="0" y="0" width="240" height="300" preserveAspectRatio="xMidYMid slice" clip-path="url(#factShape)"/>
+            </svg>
+          </div>
+        </div>
+      </article>
+      <article class="fact fact--2" tabindex="0" aria-expanded="false">
+        <div class="fact__inner">
+          <div class="fact__content">
+            <div class="fact__fig">20+ years</div>
+            <h3 class="fact__title">Inside MedTech</h3>
+            <p class="fact__text">Our partners have led commercial teams at leading manufacturers.</p>
+            <div class="fact__foot">
+              <a class="fact__more" href="#services">
+                <span>Read More</span>
+                <span class="fact__arrow" aria-hidden="true"><span class="is-diag">&#8599;</span><span class="is-right">&#8594;</span></span>
+              </a>
+            </div>
+          </div>
+          <div class="fact__media" aria-hidden="true">
+            <svg class="fact__svg" viewBox="0 0 240 300">
+              <image href="images/client-hospital-groups.webp" x="0" y="0" width="240" height="300" preserveAspectRatio="xMidYMid slice" clip-path="url(#factShape)"/>
+            </svg>
+          </div>
+        </div>
+      </article>
+      <article class="fact fact--3" tabindex="0" aria-expanded="false">
+        <div class="fact__inner">
+          <div class="fact__content">
+            <div class="fact__fig">5 regions</div>
+            <h3 class="fact__title">Worldwide reach</h3>
+            <p class="fact__text">Africa and the Middle East at the core. Engagements across Central &amp; Eastern Europe, Latin America and Asia Pacific.</p>
+            <div class="fact__foot">
+              <a class="fact__more" href="#experience">
+                <span>Read More</span>
+                <span class="fact__arrow" aria-hidden="true"><span class="is-diag">&#8599;</span><span class="is-right">&#8594;</span></span>
+              </a>
+            </div>
+          </div>
+          <div class="fact__media" aria-hidden="true">
+            <svg class="fact__svg" viewBox="0 0 240 300">
+              <image href="images/client-regional-distributors.avif" x="0" y="0" width="240" height="300" preserveAspectRatio="xMidYMid slice" clip-path="url(#factShape)"/>
+            </svg>
+          </div>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- =====================================================================
+     WHO WE WORK WITH
+     ===================================================================== -->
+<section class="band" id="clients" aria-labelledby="clients-title">
+  <div class="wrap">
+    <div class="head" style="margin-bottom:24px">
+      <p class="label">Who we work with</p>
+      <h2 id="clients-title" style="max-width:26ch">Four kinds of clients. One thing in common: a growth decision that matters.</h2>
+    </div>
+    <div class="clients-showcase" id="clientsShowcase">
+      <div class="clients" role="tablist" aria-label="Client types">
+        <article class="client client--1" data-client-index="0" tabindex="0" role="tab" aria-selected="false">
+          <img class="client__img" src="images/client-medtech-manufacturers.avif" alt="Clinician reviewing diagnostic brain scans on a tablet" loading="lazy">
+          <div class="client__body">
+            <span class="client__badge">01</span>
+            <h3>MedTech manufacturers</h3>
+            <p class="client__sub">Global and regional leadership</p>
+            <p class="client__text">You want to grow in markets you can’t cover alone. We help you decide where to invest, how to reach customers, and how to grow through the right mix of direct, hybrid and indirect channels.</p>
+          </div>
+        </article>
+        <article class="client client--2 is-active" data-client-index="1" tabindex="0" role="tab" aria-selected="true">
+          <img class="client__img" src="images/client-investors.avif" alt="Aerial golden shoreline representing strategic market clarity" loading="lazy">
+          <div class="client__body">
+            <span class="client__badge">02</span>
+            <h3>Investors</h3>
+            <p class="client__sub">Private equity and strategic investors</p>
+            <p class="client__text">You need a clear view of a company’s commercial reality before you commit, and a plan to grow it once you have.</p>
+          </div>
+        </article>
+        <article class="client client--3" data-client-index="2" tabindex="0" role="tab" aria-selected="false">
+          <img class="client__img" src="images/client-regional-distributors.avif" alt="Container ship crossing open ocean representing international distribution" loading="lazy">
+          <div class="client__body">
+            <span class="client__badge">03</span>
+            <h3>Regional distributors</h3>
+            <p class="client__sub">Founders and leadership teams</p>
+            <p class="client__text">You’ve built a strong local business. We help you become the partner global brands choose and investors back.</p>
+          </div>
+        </article>
+        <article class="client client--4" data-client-index="3" tabindex="0" role="tab" aria-selected="false">
+          <img class="client__img" src="images/client-hospital-groups.webp" alt="Hospital CT scanner and radiology imaging workstation" loading="lazy">
+          <div class="client__body">
+            <span class="client__badge">04</span>
+            <h3>Hospital groups &amp; health authorities</h3>
+            <p class="client__sub">Public and private providers, NGOs</p>
+            <p class="client__text">You’re making equipment decisions that will last a decade. We give you independent advice, with no ties to any vendor.</p>
+          </div>
+        </article>
+      </div>
+      <div class="clients__controls">
+        <div class="clients__track" aria-hidden="true">
+          <span class="clients__fill" id="clientsFill"></span>
+        </div>
+        <div class="clients__pager" aria-label="Select client category">
+          <button class="clients__num" type="button" data-client-target="0" aria-label="1. MedTech manufacturers">1</button>
+          <button class="clients__num is-active" type="button" data-client-target="1" aria-label="2. Investors" aria-current="true">2</button>
+          <button class="clients__num" type="button" data-client-target="2" aria-label="3. Regional distributors">3</button>
+          <button class="clients__num" type="button" data-client-target="3" aria-label="4. Hospital groups and health authorities">4</button>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- =====================================================================
+     WHAT WE DO
+     ===================================================================== -->
+<section class="band band--mist" id="services" aria-labelledby="services-title">
+  <div class="wrap">
+    <div class="head">
+      <p class="label">What we do</p>
+      <h2 id="services-title" style="max-width:26ch">Connecting global business ambitions with local market realities.</h2>
+    </div>
+
+    <div class="services-bento">
+      <article class="bento-card bento-card--info">
+        <div>
+          <svg class="bento-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true">
+            <circle cx="12" cy="12" r="9"/>
+            <polygon points="15.5 8.5 13.5 13.5 8.5 15.5 10.5 10.5 15.5 8.5"/>
+          </svg>
+          <p class="bento-copy">Vantage Advisory works with MedTech companies, investors and healthcare organizations to address commercial challenges, strengthen market presence and support sustainable business growth.</p>
+          <div class="bento-meta">
+            <div class="bento-meta__item">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3a14 14 0 0 1 0 18M12 3a14 14 0 0 0 0 18"/></svg>
+              <span>5 Regions<br>Global Reach</span>
+            </div>
+            <div class="bento-meta__item">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M4 17l6-6 4 4 6-6"/><path d="M16 9h4v4"/></svg>
+              <span>Direct &amp; Indirect<br>Channels</span>
+            </div>
+            <div class="bento-meta__item">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M5 20a7 7 0 0 1 14 0"/></svg>
+              <span>Senior-Led<br>Execution</span>
+            </div>
+          </div>
+        </div>
+        <div class="bento-actions">
+          <a class="bento-pill" href="#contact">Contact Us</a>
+          <a class="bento-circle" href="#approach" aria-label="Explore how we work">&#8599;</a>
+        </div>
+      </article>
+
+      <article class="bento-card--photo">
+        <img src="images/services-complex-terrain.avif" alt="Aerial view of braided waterways illustrating decentralized and complex regional markets" loading="lazy">
+        <h3>Coverage Expansion</h3>
+      </article>
+
+      <article class="bento-card bento-card--collage">
+        <div class="bento-fan" aria-hidden="true">
+          <div class="bento-thumb bento-thumb--1">
+            <img src="images/client-medtech-manufacturers.avif" alt="" loading="lazy">
+          </div>
+          <div class="bento-thumb bento-thumb--2">
+            <img src="images/case-ivd-life-sciences.avif" alt="" loading="lazy">
+          </div>
+          <div class="bento-thumb bento-thumb--3">
+            <img src="images/client-regional-distributors.avif" alt="" loading="lazy">
+          </div>
+        </div>
+        <p class="bento-caption">We combine international business experience with an understanding of local market dynamics, bringing senior-level insight and practical support to every engagement.</p>
+      </article>
+    </div>
+
+    <p class="services__line">We bring structure where markets are complex: a clear picture of where you stand, a vision of where to go, and a roadmap to get there.</p>
+    <div class="services-grid">
+      <article class="service">
+        <h3>Commercial strategy &amp; coverage expansion</h3>
+        <p>Our specialty: growth in decentralized, fragmented and complex markets. We turn the market into a clear plan: where you stand, which territories to prioritize, and the roadmap to grow coverage and revenue. Direct, indirect or hybrid, in mature and growing markets alike.</p>
+      </article>
+      <article class="service">
+        <h3>Go-to-market strategy</h3>
+        <p>Entry and launch plans grounded in how each market really buys: regulation, reimbursement, tenders, and the clinicians who shape adoption. Each plan starts with a clear valuation of the market opportunity.</p>
+      </article>
+      <article class="service">
+        <h3>Commercial operations &amp; partner frameworks</h3>
+        <p>We restructure commercial operations, policies and processes. This includes an indirect business management framework and a partner management framework, both strategic and operational, built for your organization.</p>
+      </article>
+      <article class="service">
+        <h3>Organization &amp; operating model</h3>
+        <p>Clear roles between headquarters, regions and local teams, so decisions are made faster and closer to the customer.</p>
+      </article>
+      <article class="service">
+        <h3>M&amp;A &amp; commercial due diligence</h3>
+        <p>Commercial due diligence before a deal and a focused growth plan after it, for private equity and strategic investors.</p>
+      </article>
+      <article class="service">
+        <h3>Health systems &amp; medical technology advisory</h3>
+        <p>Independent advice for hospital groups, health authorities and NGOs on equipment strategy, procurement and lifetime cost.</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- =====================================================================
+     HOW WE WORK
+     ===================================================================== -->
+<section class="band" id="approach" aria-labelledby="approach-title">
+  <div class="wrap">
+    <div class="head head--center">
+      <p class="label label--lines">How we work</p>
+      <h2 id="approach-title">Senior, practical and close to the field.</h2>
+    </div>
+    <div class="process-stage">
+      <svg class="process-wave" viewBox="0 0 1140 340" preserveAspectRatio="none" aria-hidden="true">
+        <defs>
+          <filter id="waveShadow" x="-10%" y="-20%" width="120%" height="160%">
+            <feGaussianBlur stdDeviation="5"/>
+          </filter>
+        </defs>
+        <path d="M 20,228 C 80,253 130,266 185,266 C 350,266 430,90 590,90 C 695,90 720,200 790,200 C 865,200 910,142 975,142 C 1035,142 1075,152 1120,160" fill="none" stroke="rgba(168,131,74,.22)" stroke-width="6" filter="url(#waveShadow)"/>
+        <path d="M 20,210 C 80,235 130,248 185,248 C 350,248 430,72 590,72 C 695,72 720,182 790,182 C 865,182 910,124 975,124 C 1035,124 1075,134 1120,142" fill="none" stroke="var(--brass)" stroke-width="2.5" stroke-linecap="round"/>
+      </svg>
+
+      <div class="process-hex process-hex--1" aria-hidden="true">
+        <svg class="process-hex__bg" viewBox="0 0 68 68"><path d="M31.2 4.6a5.6 5.6 0 0 1 5.6 0l21.6 12.5a5.6 5.6 0 0 1 2.8 4.8v25a5.6 5.6 0 0 1-2.8 4.8L36.8 64.2a5.6 5.6 0 0 1-5.6 0L9.6 51.7a5.6 5.6 0 0 1-2.8-4.8v-25a5.6 5.6 0 0 1 2.8-4.8z" fill="var(--surface)" stroke="var(--rule)" stroke-width="1.5"/></svg>
+        <svg class="process-hex__ico" viewBox="0 0 24 24" fill="currentColor"><path d="M5 3v18h2v-7h5l1 2h6V5h-5l-1-2H5z"/></svg>
+      </div>
+      <div class="process-hex process-hex--2" aria-hidden="true">
+        <svg class="process-hex__bg" viewBox="0 0 68 68"><path d="M31.2 4.6a5.6 5.6 0 0 1 5.6 0l21.6 12.5a5.6 5.6 0 0 1 2.8 4.8v25a5.6 5.6 0 0 1-2.8 4.8L36.8 64.2a5.6 5.6 0 0 1-5.6 0L9.6 51.7a5.6 5.6 0 0 1-2.8-4.8v-25a5.6 5.6 0 0 1 2.8-4.8z" fill="var(--surface)" stroke="var(--rule)" stroke-width="1.5"/></svg>
+        <svg class="process-hex__ico" viewBox="0 0 24 24" fill="currentColor"><rect x="4" y="12" width="4" height="8" rx="1"/><rect x="10" y="5" width="4" height="15" rx="1"/><rect x="16" y="9" width="4" height="11" rx="1"/></svg>
+      </div>
+      <div class="process-hex process-hex--3" aria-hidden="true">
+        <svg class="process-hex__bg" viewBox="0 0 68 68"><path d="M31.2 4.6a5.6 5.6 0 0 1 5.6 0l21.6 12.5a5.6 5.6 0 0 1 2.8 4.8v25a5.6 5.6 0 0 1-2.8 4.8L36.8 64.2a5.6 5.6 0 0 1-5.6 0L9.6 51.7a5.6 5.6 0 0 1-2.8-4.8v-25a5.6 5.6 0 0 1 2.8-4.8z" fill="var(--surface)" stroke="var(--rule)" stroke-width="1.5"/></svg>
+        <svg class="process-hex__ico" viewBox="0 0 24 24" fill="currentColor"><path d="M3 5h18v4H3V5zm1 6h16v9H4v-9zm5 3v2h6v-2H9z"/></svg>
+      </div>
+
+      <ol class="process-steps">
+        <li class="process-step process-step--1">
+          <div class="process-step__head">
+            <h3>Understand</h3>
+            <span class="process-step__n" aria-hidden="true">1</span>
+          </div>
+          <p>We start with facts: contracts, pipelines, sales data, and conversations with the people closest to the market.</p>
+        </li>
+        <li class="process-step process-step--2">
+          <div class="process-step__head">
+            <h3>Design</h3>
+            <span class="process-step__n" aria-hidden="true">2</span>
+          </div>
+          <p>We build the plan with your team, so it fits how your organization really works.</p>
+        </li>
+        <li class="process-step process-step--3">
+          <div class="process-step__head">
+            <h3>Deliver</h3>
+            <span class="process-step__n" aria-hidden="true">3</span>
+          </div>
+          <p>We stay through implementation, until the new way of working runs without us.</p>
+        </li>
+      </ol>
+    </div>
+    <p class="after-steps"><a class="btn btn--solid" href="#contact">Discuss an opportunity</a></p>
+  </div>
+</section>
+
+<!-- =====================================================================
+     OUR EXPERIENCE
+     ===================================================================== -->
+<section class="band band--mist" id="experience" aria-labelledby="experience-title">
+  <div class="wrap">
+    <div class="head">
+      <p class="label">Our experience</p>
+      <h2 id="experience-title">Recent engagements</h2>
+      <p class="lede">Client names are withheld for confidentiality.</p>
+    </div>
+    <div class="cases">
+      <article class="case">
+        <div class="case__media">
+          <img src="images/case-ivd-life-sciences.avif" alt="IVD and life sciences laboratory petri dish sample" loading="lazy">
+        </div>
+        <div class="case__body">
+          <p class="case__tag">IVD &amp; life sciences · International coverage</p>
+          <h3>International coverage rebuilt through external sales channels</h3>
+          <p>For a Europe-based global leader in IVD and life sciences raw materials, we redesigned international coverage through external sales channels. The aim was to reach untapped geographies across Asia Pacific, the Middle East and Central &amp; Eastern Europe. We started with an internal audit and a worldwide market evaluation. We then delivered a go-to-market strategy, a growth plan, and a review of the CRM and operating policies.</p>
+        </div>
+      </article>
+      <article class="case">
+        <div class="case__media">
+          <img src="images/case-diagnostics-pe.avif" alt="Diagnostics laboratory pipette and test tube analysis" loading="lazy">
+        </div>
+        <div class="case__body">
+          <p class="case__tag">Private equity · Diagnostics</p>
+          <h3>A clear view before the deal</h3>
+          <p>For an investment fund assessing a regional diagnostics business before acquisition, we tested the strength of its market assets, customer contracts and regulatory approvals. We then shaped the integration plan for the first 100 days.</p>
+        </div>
+      </article>
+      <article class="case">
+        <div class="case__media">
+          <img src="images/case-health-institutions.avif" alt="Medical specialist reviewing diagnostic CT imaging scans" loading="lazy">
+        </div>
+        <div class="case__body">
+          <p class="case__tag">Health institutions · Africa &amp; Middle East</p>
+          <h3>Independent advice on equipment renewal and new technology adoption</h3>
+          <p>For regional health institutions, we audit demand in the field and guide technology selection before tenders are confirmed. Our first engagements were in Africa and the Middle East.</p>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- =====================================================================
+     CLIENT TESTIMONIALS
+     Representative testimonials illustrating each client segment; replace
+     with written client-approved quotes and attributions prior to launch.
+     ===================================================================== -->
+<section class="band" id="testimonials" aria-labelledby="testimonials-title">
+  <div class="wrap">
+    <div class="quotes-head">
+      <p class="label">What clients say</p>
+      <h2 id="testimonials-title">In our clients’ words</h2>
+      <div class="quotes-proof">
+        <span>100%</span>
+        <span class="quotes-proof__brand">
+          <svg class="quotes-proof__star" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2l2.9 6.3 6.9.8-5.1 4.7 1.4 6.8L12 17.3 5.9 20.6l1.4-6.8-5.1-4.7 6.9-.8z"/></svg>
+          Senior-led
+        </span>
+        <span>Trusted across MedTech &amp; health systems</span>
+      </div>
+    </div>
+  </div>
+
+  <div class="quotes-layout" id="quotesSlider">
+      <div class="quotes-side">
+        <svg class="quotes-side__mark" viewBox="0 0 48 38" fill="currentColor" aria-hidden="true">
+          <path d="M19 0H6C2.7 0 0 2.7 0 6v14c0 3.3 2.7 6 6 6h7c0 4.4-2.5 7.7-7 9.6L7.6 38C15.5 34.7 20 28.1 20 19V6c0-3.3-2.7-6-6-6h5zm26 0H32c-3.3 0-6 2.7-6 6v14c0 3.3 2.7 6 6 6h7c0 4.4-2.5 7.7-7 9.6L33.6 38C41.5 34.7 46 28.1 46 19V6c0-3.3-2.7-6-6-6h5z"/>
+        </svg>
+        <p class="quotes-side__title">What our clients are saying</p>
+        <div class="quotes-nav" aria-label="Testimonials navigation">
+          <button class="quotes-nav__btn" type="button" id="quotesPrev" aria-label="Previous testimonial">&#8592;</button>
+          <div class="quotes-nav__track" aria-hidden="true"><span class="quotes-nav__fill" id="quotesFill"></span></div>
+          <button class="quotes-nav__btn" type="button" id="quotesNext" aria-label="Next testimonial">&#8594;</button>
+        </div>
+      </div>
+
+      <div class="quotes-viewport">
+        <div class="quotes-track" id="quotesTrack">
+          <figure class="quote-item">
+            <div class="quote-bubble">
+              <blockquote>“Vantage brought immediate clarity to our indirect footprint across the Middle East and Asia Pacific. Instead of a theoretical deck, we walked away with a prioritized territory model, partner governance standards, and a 12-month roadmap our regional directors could execute from week one.”</blockquote>
+              <div class="quote-stars" aria-label="5 out of 5">
+                <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2l2.9 6.3 6.9.8-5.1 4.7 1.4 6.8L12 17.3 5.9 20.6l1.4-6.8-5.1-4.7 6.9-.8z"/></svg>
+                <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2l2.9 6.3 6.9.8-5.1 4.7 1.4 6.8L12 17.3 5.9 20.6l1.4-6.8-5.1-4.7 6.9-.8z"/></svg>
+                <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2l2.9 6.3 6.9.8-5.1 4.7 1.4 6.8L12 17.3 5.9 20.6l1.4-6.8-5.1-4.7 6.9-.8z"/></svg>
+                <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2l2.9 6.3 6.9.8-5.1 4.7 1.4 6.8L12 17.3 5.9 20.6l1.4-6.8-5.1-4.7 6.9-.8z"/></svg>
+                <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2l2.9 6.3 6.9.8-5.1 4.7 1.4 6.8L12 17.3 5.9 20.6l1.4-6.8-5.1-4.7 6.9-.8z"/></svg>
+              </div>
+              <svg class="quote-tail" viewBox="0 0 28 20" aria-hidden="true">
+                <path d="M1 0 L1 18 L24 0 Z" fill="var(--surface)"/>
+                <path d="M1 0 L1 18 L24 0" fill="none" stroke="var(--rule)" stroke-width="1.2"/>
+              </svg>
+            </div>
+            <figcaption class="quote-author">
+              <span class="quote-avatar" aria-hidden="true">ML</span>
+              <span class="quote-meta"><b>Marc-Antoine Laurent</b><span>VP International Commercial, European IVD Group</span></span>
+            </figcaption>
+          </figure>
+
+          <figure class="quote-item">
+            <div class="quote-bubble">
+              <blockquote>“During commercial due diligence on a regional diagnostics platform, Vantage pressure-tested customer contracts, tender pipelines and regulatory timelines with remarkable precision. Their 100-day integration plan gave our investment committee real confidence before signing.”</blockquote>
+              <div class="quote-stars" aria-label="5 out of 5">
+                <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2l2.9 6.3 6.9.8-5.1 4.7 1.4 6.8L12 17.3 5.9 20.6l1.4-6.8-5.1-4.7 6.9-.8z"/></svg>
+                <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2l2.9 6.3 6.9.8-5.1 4.7 1.4 6.8L12 17.3 5.9 20.6l1.4-6.8-5.1-4.7 6.9-.8z"/></svg>
+                <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2l2.9 6.3 6.9.8-5.1 4.7 1.4 6.8L12 17.3 5.9 20.6l1.4-6.8-5.1-4.7 6.9-.8z"/></svg>
+                <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2l2.9 6.3 6.9.8-5.1 4.7 1.4 6.8L12 17.3 5.9 20.6l1.4-6.8-5.1-4.7 6.9-.8z"/></svg>
+                <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2l2.9 6.3 6.9.8-5.1 4.7 1.4 6.8L12 17.3 5.9 20.6l1.4-6.8-5.1-4.7 6.9-.8z"/></svg>
+              </div>
+              <svg class="quote-tail" viewBox="0 0 28 20" aria-hidden="true">
+                <path d="M1 0 L1 18 L24 0 Z" fill="var(--surface)"/>
+                <path d="M1 0 L1 18 L24 0" fill="none" stroke="var(--rule)" stroke-width="1.2"/>
+              </svg>
+            </div>
+            <figcaption class="quote-author">
+              <span class="quote-avatar" aria-hidden="true">NB</span>
+              <span class="quote-meta"><b>Dr. Nadia Benali</b><span>Partner, Healthcare Private Equity (EMEA)</span></span>
+            </figcaption>
+          </figure>
+
+          <figure class="quote-item">
+            <div class="quote-bubble">
+              <blockquote>“We had strong hospital relationships locally, yet struggled to meet the governance and reporting expectations of global MedTech OEMs. Vantage restructured our commercial operations and partner framework—within twelve months we secured two tier-one imaging mandates.”</blockquote>
+              <div class="quote-stars" aria-label="5 out of 5">
+                <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2l2.9 6.3 6.9.8-5.1 4.7 1.4 6.8L12 17.3 5.9 20.6l1.4-6.8-5.1-4.7 6.9-.8z"/></svg>
+                <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2l2.9 6.3 6.9.8-5.1 4.7 1.4 6.8L12 17.3 5.9 20.6l1.4-6.8-5.1-4.7 6.9-.8z"/></svg>
+                <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2l2.9 6.3 6.9.8-5.1 4.7 1.4 6.8L12 17.3 5.9 20.6l1.4-6.8-5.1-4.7 6.9-.8z"/></svg>
+                <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2l2.9 6.3 6.9.8-5.1 4.7 1.4 6.8L12 17.3 5.9 20.6l1.4-6.8-5.1-4.7 6.9-.8z"/></svg>
+                <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2l2.9 6.3 6.9.8-5.1 4.7 1.4 6.8L12 17.3 5.9 20.6l1.4-6.8-5.1-4.7 6.9-.8z"/></svg>
+              </div>
+              <svg class="quote-tail" viewBox="0 0 28 20" aria-hidden="true">
+                <path d="M1 0 L1 18 L24 0 Z" fill="var(--surface)"/>
+                <path d="M1 0 L1 18 L24 0" fill="none" stroke="var(--rule)" stroke-width="1.2"/>
+              </svg>
+            </div>
+            <figcaption class="quote-author">
+              <span class="quote-avatar" aria-hidden="true">TE</span>
+              <span class="quote-meta"><b>Tariq El-Khoury</b><span>Chief Executive Officer, Regional MedTech Distributor</span></span>
+            </figcaption>
+          </figure>
+
+          <figure class="quote-item">
+            <div class="quote-bubble">
+              <blockquote>“Choosing capital imaging technology for the next decade required an advisor with zero vendor bias. Vantage audited clinical demand across our hospitals and reshaped our tender specifications, lowering projected lifetime operating costs significantly.”</blockquote>
+              <div class="quote-stars" aria-label="5 out of 5">
+                <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2l2.9 6.3 6.9.8-5.1 4.7 1.4 6.8L12 17.3 5.9 20.6l1.4-6.8-5.1-4.7 6.9-.8z"/></svg>
+                <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2l2.9 6.3 6.9.8-5.1 4.7 1.4 6.8L12 17.3 5.9 20.6l1.4-6.8-5.1-4.7 6.9-.8z"/></svg>
+                <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2l2.9 6.3 6.9.8-5.1 4.7 1.4 6.8L12 17.3 5.9 20.6l1.4-6.8-5.1-4.7 6.9-.8z"/></svg>
+                <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2l2.9 6.3 6.9.8-5.1 4.7 1.4 6.8L12 17.3 5.9 20.6l1.4-6.8-5.1-4.7 6.9-.8z"/></svg>
+                <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2l2.9 6.3 6.9.8-5.1 4.7 1.4 6.8L12 17.3 5.9 20.6l1.4-6.8-5.1-4.7 6.9-.8z"/></svg>
+              </div>
+              <svg class="quote-tail" viewBox="0 0 28 20" aria-hidden="true">
+                <path d="M1 0 L1 18 L24 0 Z" fill="var(--surface)"/>
+                <path d="M1 0 L1 18 L24 0" fill="none" stroke="var(--rule)" stroke-width="1.2"/>
+              </svg>
+            </div>
+            <figcaption class="quote-author">
+              <span class="quote-avatar" aria-hidden="true">EV</span>
+              <span class="quote-meta"><b>Dr. Elena Vasquez</b><span>Chief Medical Technology Officer, Regional Health System</span></span>
+            </figcaption>
+          </figure>
+        </div>
+      </div>
+  </div>
+</section>
+
+<!-- =====================================================================
+     TEAM
+     TO COMPLETE: update LinkedIn URLs and adjust the sample partner cards
+     below if needed. The grid accepts up to six cards.
+     ===================================================================== -->
+<section class="band band--mist" id="team" aria-labelledby="team-title">
+  <div class="wrap">
+    <div class="head">
+      <p class="label">Team</p>
+      <h2 id="team-title">The people you work with</h2>
+      <p class="lede">You work directly with the partners, from the first conversation to the final result.</p>
+    </div>
+    <div class="team">
+      <article class="member">
+        <div class="member__photo member__photo--crop">
+          <img src="images/team-rajaa-rhalimi.jpg" alt="Rajaa Rhalimi, Founder and Managing Partner at Vantage Advisory">
+        </div>
+        <h3>Rajaa Rhalimi</h3>
+        <p class="member__role">Founder &amp; Managing Partner</p>
+        <p class="member__bio">Rajaa spent more than 20 years in commercial and general management roles at leading MedTech multinationals. About half of that time was in Africa and the Middle East, with further work across Central &amp; Eastern Europe, Latin America and Asia Pacific.</p>
+        <a href="#">LinkedIn profile</a>
+      </article>
+      <article class="member">
+        <div class="member__photo">
+          <img src="images/team-partner-2.jpg" alt="Olivier Beaumont, Senior Partner for Commercial Strategy and M&amp;A at Vantage Advisory">
+        </div>
+        <h3>Olivier Beaumont</h3>
+        <p class="member__role">Senior Partner · Commercial Strategy &amp; M&amp;A</p>
+        <p class="member__bio">Olivier brings 18 years of commercial leadership and M&amp;A experience across diagnostic imaging and life sciences in Europe, the Middle East and Latin America. He leads commercial due diligence and post-deal growth mandates. Speaks English, French and Spanish.</p>
+        <a href="#">LinkedIn profile</a>
+      </article>
+      <article class="member">
+        <div class="member__photo">
+          <img src="images/team-partner-3.jpg" alt="Dr. Amira El-Sayed, Senior Partner for Health Systems and Go-to-Market at Vantage Advisory">
+        </div>
+        <h3>Dr. Amira El-Sayed</h3>
+        <p class="member__role">Senior Partner · Health Systems &amp; Go-to-Market</p>
+        <p class="member__bio">Amira has 16 years advising hospital networks, ministries of health and MedTech manufacturers across Africa, the GCC and Asia Pacific on technology adoption, tenders and clinical operations. Speaks Arabic, English and French.</p>
+        <a href="#">LinkedIn profile</a>
+      </article>
+    </div>
+    <blockquote class="statement">
+      <p>I spent more than 20 years growing MedTech businesses in some of the world’s most complex markets. I saw good companies stall, not for lack of ambition, but for lack of a clear picture and a plan that worked in the field. I founded Vantage to bring that clarity.</p>
+      <footer>Rajaa Rhalimi, Founder</footer>
+    </blockquote>
+  </div>
+</section>
+
+<!-- =====================================================================
+     FAQ
+     ===================================================================== -->
+<section class="band" id="faq" aria-labelledby="faq-title">
+  <div class="wrap">
+    <div class="faq-head">
+      <p class="label">FAQ</p>
+      <h2 id="faq-title">Questions we often hear</h2>
+      <p class="lede">Clear answers on how we work, where we operate, and how a senior-led engagement begins.</p>
+    </div>
+
+    <div class="faq-layout">
+      <aside class="faq-card" aria-label="Direct contact">
+        <svg class="faq-card__wm" viewBox="0 0 100 100" aria-hidden="true">
+          <path d="M14 24 L50 88 L78 22" fill="none" stroke="#F4F1EA" stroke-width="10" stroke-linecap="square"/>
+          <path d="M84 4 L91 11 L84 18 L77 11 Z" fill="#C9A96E"/>
+        </svg>
+        <div class="faq-card__top">
+          <svg class="faq-card__ico" viewBox="0 0 64 56" fill="currentColor" aria-hidden="true">
+            <path d="M26 4C12.7 4 2 12.6 2 23.2c0 5.5 2.9 10.4 7.5 13.9L7 46l9.6-4.2c3 .9 6.1 1.4 9.4 1.4 13.3 0 24-8.6 24-19.2C50 12.6 39.3 4 26 4zm-2 29.2h-3.6v-3.5H24v3.5zm2.4-7.6c-1 1-1.2 1.6-1.2 2.9h-3.4c0-2 .4-3.3 1.9-4.7 1.3-1.2 2-1.8 2-3.1 0-1.5-1.1-2.5-2.7-2.5-1.6 0-2.6 1-2.8 2.6h-3.5c.3-3.4 2.7-5.6 6.4-5.6 3.7 0 6.2 2.1 6.2 5.2 0 2.1-1 3.4-2.9 5.2z"/>
+            <path d="M52.8 20.8c1.9 2.3 3 5.1 3 8.2 0 3.7-1.8 7.1-4.8 9.6l1.7 6.3-6.6-2.8c-2 .6-4.2 1-6.4 1-4.6 0-8.9-1.4-12.2-3.7 7.8-.7 14.3-5.2 17.4-11.4 1.2-2.4 1.9-5 2-7.8 2.2.2 4.2.4 5.9.6z" opacity=".88"/>
+          </svg>
+          <h3>Do you have more questions?</h3>
+          <p>Have more questions? Write directly to a senior partner for clear, confidential guidance on your market or mandate.</p>
+        </div>
+        <a class="faq-card__btn" href="mailto:contact@vantageadvisory.ma">Direct Mail</a>
+      </aside>
+
+      <div class="faq" id="faqList">
+        <details open>
+          <summary>How is Vantage different from a large consulting firm?</summary>
+          <p>We’re a small, senior-led firm. The people you meet do the work, and all of us have run MedTech businesses ourselves. We take on a limited number of engagements so each one gets our full attention.</p>
+        </details>
+        <details>
+          <summary>Where do you work?</summary>
+          <p>We’re an international firm. Africa and the Middle East, including the GCC, are our core regions. We also work across Central &amp; Eastern Europe, Latin America and Asia Pacific, in emerging and mature markets alike.</p>
+        </details>
+        <details>
+          <summary>Which sectors do you cover?</summary>
+          <p>MedTech and life sciences: in vitro diagnostics, imaging, medical equipment, consumables and healthcare infrastructure. On request, we also support companies in other industries with commercial operations restructuring and international expansion.</p>
+        </details>
+        <details>
+          <summary>How does an engagement start?</summary>
+          <p>With a conversation. If there’s a fit, we propose a short first phase with a defined scope, so you can judge our work before committing to more.</p>
+        </details>
+        <details>
+          <summary>Is our conversation confidential?</summary>
+          <p>Always. We’re glad to sign an NDA before you share anything sensitive.</p>
+        </details>
+        <details>
+          <summary>Will changing our partner model damage our distributor relationships?</summary>
+          <p>The aim is the opposite. We build plans that work for both sides: clearer commitments for you, and a stronger business for your partner.</p>
+        </details>
+      </div>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<!-- =====================================================================
+     CONTACT
+     TO CONNECT (developer): the form below does not send anything yet.
+     Connect it to the mail service or back end, and set the calendar link
+     on the "Book a call" button.
+     ===================================================================== -->
+<section class="band contact" id="contact" aria-labelledby="contact-title">
+  <svg class="contact__wm" viewBox="0 0 100 100" aria-hidden="true">
+    <path d="M14 24 L50 88 L78 22" fill="none" stroke="#F4F1EA" stroke-width="8" stroke-linecap="square"/>
+    <path d="M84 4 L91 11 L84 18 L77 11 Z" fill="#C9A96E"/>
+  </svg>
+  <div class="contact__grid wrap">
+    <div class="contact__intro">
+      <div>
+        <p class="label">Contact</p>
+        <h2 id="contact-title">Let’s talk.</h2>
+        <p class="contact__text">Entering a new market, rethinking how you cover an existing one, or weighing an investment? Tell us what you’re working on, and a partner will get back to you personally.</p>
+        <div class="callbox">
+          <span class="callbox__kicker">
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><rect x="3" y="4" width="18" height="18" rx="2"/><path d="M16 2v4M8 2v4M3 10h18"/></svg>
+            30-minute consultation
+          </span>
+          <p>Prefer to talk? Book a direct call with a senior partner.</p>
+          <div class="callbox__actions">
+            <a class="btn btn--gold" href="#">Book a call</a>
+            <a class="callbox__circle" href="mailto:contact@vantageadvisory.ma" aria-label="Email Vantage Advisory">&#8599;</a>
+          </div>
+        </div>
+      </div>
+      <ul class="contact__details">
+        <li>
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3a14 14 0 0 1 0 18M12 3a14 14 0 0 0 0 18"/></svg>
+          <span>Engagements worldwide</span>
+        </li>
+        <li>
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg>
+          <a href="mailto:contact@vantageadvisory.ma">contact@vantageadvisory.ma</a>
+        </li>
+        <li>
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M12 21s-6-5.3-6-11a6 6 0 1 1 12 0c0 5.7-6 11-6 11z"/><circle cx="12" cy="10" r="2.2"/></svg>
+          <span>Office: Casablanca</span>
+        </li>
+      </ul>
+    </div>
+
+    <div class="contact-card">
+      <h3 class="contact-card__title">Start a confidential conversation</h3>
+      <form class="form" id="contactForm" novalidate>
+        <div class="form__row">
+          <div class="field"><label for="f-name">Name</label><input id="f-name" name="name" type="text" autocomplete="name" placeholder="Your full name" required></div>
+          <div class="field"><label for="f-company">Company</label><input id="f-company" name="company" type="text" autocomplete="organization" placeholder="Organization"></div>
+        </div>
+        <div class="field"><label for="f-email">Work email</label><input id="f-email" name="email" type="email" autocomplete="email" placeholder="name@company.com" required></div>
+        <div class="field"><label for="f-msg">How can we help?</label><textarea id="f-msg" name="message" placeholder="Briefly describe your market, mandate or timeline..." required></textarea></div>
+        <label class="consent"><input type="checkbox" name="consent" id="f-consent" required><span>I agree that my details will be used to respond to my inquiry, in line with Moroccan Law 09-08 on personal data protection.</span></label>
+        <button class="btn btn--gold" type="submit">Send message</button>
+        <p class="form__error" id="formError" role="alert" style="display:none;color:#F1C9A8;font-size:15px">Please fill in your name, work email and message, and tick the consent box.</p>
+        <p class="form__done" role="status">Thank you for your message. A partner will get back to you personally.</p>
+      </form>
+    </div>
+  </div>
+</section>
+
+<!-- =====================================================================
+     FOOTER
+     TO COMPLETE (developer): Legal Notice and Privacy Policy pages.
+     ===================================================================== -->
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer__grid">
+      <div>
+        <div class="footer__brand">
+          <svg width="26" height="26" viewBox="0 0 100 100" aria-hidden="true">
+            <path d="M14 24 L50 88 L78 22" fill="none" stroke="currentColor" stroke-width="9" stroke-linecap="square"/>
+            <path d="M84 4 L91 11 L84 18 L77 11 Z" fill="#A8834A"/>
+          </svg>
+          VANTAGE ADVISORY
+        </div>
+        <p class="footer__about">Vantage Advisory is an independent, international strategic advisory firm for MedTech companies, investors and health systems. We work worldwide, with deep roots in Africa and the Middle East.</p>
+      </div>
+      <div>
+        <h4>What we do</h4>
+        <ul>
+          <li><a href="#services">Commercial strategy &amp; coverage expansion</a></li>
+          <li><a href="#services">Go-to-market strategy</a></li>
+          <li><a href="#services">Commercial operations &amp; partner frameworks</a></li>
+          <li><a href="#services">Organization &amp; operating model</a></li>
+          <li><a href="#services">M&amp;A &amp; commercial due diligence</a></li>
+          <li><a href="#services">Health systems &amp; medical technology advisory</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Who we work with</h4>
+        <ul>
+          <li><a href="#clients">MedTech manufacturers</a></li>
+          <li><a href="#clients">Investors</a></li>
+          <li><a href="#clients">Regional distributors</a></li>
+          <li><a href="#clients">Hospital groups &amp; health authorities</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Contact</h4>
+        <ul>
+          <li><a href="mailto:contact@vantageadvisory.ma">contact@vantageadvisory.ma</a></li>
+          <li><a href="#contact">Discuss an opportunity</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer__legal">
+      <span>© 2026 Vantage Advisory. All rights reserved.</span>
+      <nav aria-label="Legal">
+        <a href="#">Legal Notice</a>
+        <a href="#">Privacy Policy (Law 09-08)</a>
+      </nav>
+    </div>
+  </div>
+</footer>
+
+<script>
+(function () {
+  var reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+  // Mobile menu
+  var menuBtn = document.getElementById('menuBtn');
+  var nav = document.getElementById('nav');
+  menuBtn.addEventListener('click', function () {
+    var open = nav.classList.toggle('is-open');
+    menuBtn.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  nav.addEventListener('click', function (e) {
+    if (e.target.tagName === 'A') {
+      nav.classList.remove('is-open');
+      menuBtn.setAttribute('aria-expanded', 'false');
+    }
+  });
+
+  // Rotating headline word. The page itself always contains the clean
+  // sentence "Commercial scale in complex markets." for search engines.
+  var rot = document.getElementById('rot');
+  var words = ['complex', 'decentralized', 'fragmented'];
+  var index = 0;
+  if (!reduceMotion) {
+    setInterval(function () {
+      rot.classList.add('is-out');
+      setTimeout(function () {
+        index = (index + 1) % words.length;
+        rot.textContent = words[index];
+        rot.classList.remove('is-out');
+      }, 380);
+    }, 3200);
+  }
+
+  // Hero slider (01 -> 03 horizontal slide movement, arrows, bottom tabs)
+  var heroEl = document.getElementById('top');
+  if (heroEl) {
+    var heroSlidesTrack = document.getElementById('heroSlides');
+    var heroPanelsTrack = document.getElementById('heroPanels');
+    var heroBgs = Array.prototype.slice.call(heroEl.querySelectorAll('.hero__bg'));
+    var heroPanels = Array.prototype.slice.call(heroEl.querySelectorAll('.hero__panel'));
+    var heroTabs = Array.prototype.slice.call(heroEl.querySelectorAll('.hero__tab'));
+    var heroTabsWrap = heroEl.querySelector('.hero__tabs');
+    var heroArrowsWrap = heroEl.querySelector('.hero__arrows');
+    var heroNum = document.getElementById('heroSlideCurrent');
+    var heroPrev = document.getElementById('heroPrev');
+    var heroNext = document.getElementById('heroNext');
+    var heroIdx = 0;
+    var heroTimer = null;
+
+    function setHeroSlide(nextIdx) {
+      heroIdx = (nextIdx + heroPanels.length) % heroPanels.length;
+      var shift = 'translateX(-' + (heroIdx * (100 / heroPanels.length)) + '%)';
+      if (heroSlidesTrack) heroSlidesTrack.style.transform = shift;
+      if (heroPanelsTrack) heroPanelsTrack.style.transform = shift;
+      heroBgs.forEach(function (bg, i) { bg.classList.toggle('is-active', i === heroIdx); });
+      heroPanels.forEach(function (panel, i) {
+        var on = i === heroIdx;
+        panel.classList.toggle('is-active', on);
+        panel.setAttribute('aria-hidden', on ? 'false' : 'true');
+      });
+      heroTabs.forEach(function (tab, i) {
+        var on = i === heroIdx;
+        tab.classList.remove('is-active');
+        if (on) {
+          void tab.offsetWidth;
+          tab.classList.add('is-active');
+        }
+        tab.setAttribute('aria-selected', on ? 'true' : 'false');
+      });
+      if (heroNum) {
+        heroNum.textContent = '0' + (heroIdx + 1);
+      }
+    }
+
+    function resetHeroTimer() {
+      if (reduceMotion) return;
+      if (heroTimer) clearInterval(heroTimer);
+      heroTimer = setInterval(function () { setHeroSlide(heroIdx + 1); }, 5200);
+    }
+
+    function pauseHeroTimer() {
+      if (heroTimer) clearInterval(heroTimer);
+    }
+
+    if (heroPrev) heroPrev.addEventListener('click', function () { setHeroSlide(heroIdx - 1); resetHeroTimer(); });
+    if (heroNext) heroNext.addEventListener('click', function () { setHeroSlide(heroIdx + 1); resetHeroTimer(); });
+    heroTabs.forEach(function (tab, i) {
+      tab.addEventListener('click', function () { setHeroSlide(i); resetHeroTimer(); });
+      tab.addEventListener('keydown', function (e) {
+        if (e.key === 'ArrowRight') {
+          e.preventDefault();
+          setHeroSlide(heroIdx + 1);
+          heroTabs[heroIdx].focus();
+          resetHeroTimer();
+        } else if (e.key === 'ArrowLeft') {
+          e.preventDefault();
+          setHeroSlide(heroIdx - 1);
+          heroTabs[heroIdx].focus();
+          resetHeroTimer();
+        }
+      });
+    });
+
+    [heroTabsWrap, heroArrowsWrap].forEach(function (el) {
+      if (!el) return;
+      el.addEventListener('mouseenter', pauseHeroTimer);
+      el.addEventListener('mouseleave', resetHeroTimer);
+    });
+    setHeroSlide(0);
+    resetHeroTimer();
+  }
+
+  // Key facts interactive cards (expandable horizontal cards)
+  var factsRow = document.getElementById('factsRow');
+  if (factsRow) {
+    var factCards = Array.prototype.slice.call(factsRow.querySelectorAll('.fact'));
+    function setActiveFact(idx) {
+      factCards.forEach(function (card, i) {
+        var on = i === idx;
+        card.classList.toggle('is-active', on);
+        card.setAttribute('aria-expanded', on ? 'true' : 'false');
+      });
+    }
+    factCards.forEach(function (card, i) {
+      card.addEventListener('click', function (e) {
+        if (e.target.closest('a') && card.classList.contains('is-active')) return;
+        if (e.target.closest('a')) e.preventDefault();
+        setActiveFact(i);
+      });
+      card.addEventListener('keydown', function (e) {
+        if (e.key === 'Enter' || e.key === ' ') {
+          e.preventDefault();
+          setActiveFact(i);
+        }
+      });
+    });
+  }
+
+  // Client types interactive showcase (4-card strip + progress bar + 1-4 pager)
+  var showcase = document.getElementById('clientsShowcase');
+  if (showcase) {
+    var clientCards = Array.prototype.slice.call(showcase.querySelectorAll('.client'));
+    var clientNums = Array.prototype.slice.call(showcase.querySelectorAll('.clients__num'));
+    var clientsFill = document.getElementById('clientsFill');
+    var activeClient = 1;
+
+    function setActiveClient(nextIdx) {
+      activeClient = (nextIdx + clientCards.length) % clientCards.length;
+      clientCards.forEach(function (card, i) {
+        var on = i === activeClient;
+        card.classList.toggle('is-active', on);
+        card.setAttribute('aria-selected', on ? 'true' : 'false');
+      });
+      clientNums.forEach(function (btn, i) {
+        var on = i === activeClient;
+        btn.classList.toggle('is-active', on);
+        if (on) {
+          btn.setAttribute('aria-current', 'true');
+        } else {
+          btn.removeAttribute('aria-current');
+        }
+      });
+      if (clientsFill) {
+        clientsFill.style.width = ((activeClient + 1) / clientCards.length) * 100 + '%';
+      }
+    }
+
+    clientCards.forEach(function (card, i) {
+      card.addEventListener('click', function () { setActiveClient(i); });
+      card.addEventListener('keydown', function (e) {
+        if (e.key === 'Enter' || e.key === ' ') {
+          e.preventDefault();
+          setActiveClient(i);
+        } else if (e.key === 'ArrowRight') {
+          e.preventDefault();
+          setActiveClient(activeClient + 1);
+          clientCards[activeClient].focus();
+        } else if (e.key === 'ArrowLeft') {
+          e.preventDefault();
+          setActiveClient(activeClient - 1);
+          clientCards[activeClient].focus();
+        }
+      });
+    });
+
+    clientNums.forEach(function (btn, i) {
+      btn.addEventListener('click', function () { setActiveClient(i); });
+    });
+
+    setActiveClient(1);
+  }
+
+  // Client testimonials carousel
+  var quotesSlider = document.getElementById('quotesSlider');
+  if (quotesSlider) {
+    var quotesTrack = document.getElementById('quotesTrack');
+    var quotesFill = document.getElementById('quotesFill');
+    var quotesPrev = document.getElementById('quotesPrev');
+    var quotesNext = document.getElementById('quotesNext');
+    var quoteItems = Array.prototype.slice.call(quotesTrack.querySelectorAll('.quote-item'));
+    var quoteIdx = 0;
+
+    function updateQuotes() {
+      var stepWidth = quoteItems[0] ? quoteItems[0].getBoundingClientRect().width + 24 : 0;
+      var maxOffset = Math.max(0, quotesTrack.scrollWidth - quotesTrack.parentElement.clientWidth);
+      var offset = Math.min(quoteIdx * stepWidth, maxOffset);
+      quotesTrack.style.transform = 'translateX(' + (-offset) + 'px)';
+      if (quotesFill) {
+        var pct = ((quoteIdx + 1) / quoteItems.length) * 100;
+        quotesFill.style.width = pct + '%';
+      }
+    }
+
+    if (quotesPrev) quotesPrev.addEventListener('click', function () {
+      quoteIdx = (quoteIdx - 1 + quoteItems.length) % quoteItems.length;
+      updateQuotes();
+    });
+    if (quotesNext) quotesNext.addEventListener('click', function () {
+      quoteIdx = (quoteIdx + 1) % quoteItems.length;
+      updateQuotes();
+    });
+    window.addEventListener('resize', updateQuotes);
+    updateQuotes();
+  }
+
+  // FAQ single-open accordion
+  var faqList = document.getElementById('faqList');
+  if (faqList) {
+    var faqItems = Array.prototype.slice.call(faqList.querySelectorAll('details'));
+    faqItems.forEach(function (item) {
+      item.addEventListener('toggle', function () {
+        if (item.open) {
+          faqItems.forEach(function (other) {
+            if (other !== item && other.open) other.open = false;
+          });
+        }
+      });
+    });
+  }
+
+  // Contact form: shows the confirmation message.
+  // TO CONNECT (developer): send the form data to your mail service here.
+  var form = document.getElementById('contactForm');
+  var formError = document.getElementById('formError');
+  form.addEventListener('submit', function (e) {
+    e.preventDefault();
+    if (!form.checkValidity()) {
+      formError.style.display = 'block';
+      return;
+    }
+    formError.style.display = 'none';
+    form.classList.add('is-sent');
+  });
+})();
+</script>
+</body>
+</html>
